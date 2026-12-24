@@ -1,0 +1,1247 @@
+ListingRef|Vehicle|Year|Mileage|Price|Fuel|Gearbox|Colour|Dealer|Listed
+L00001|Vauxhall Mokka|2015|81,180 miles|GBP 3,420.01|petrol|M|Black|York Autos|2026-11-13
+L00002|Nissan Juke|2014|95.5k|2929|Diesel|Automatic|GREY|Leeds Motors|2026-11-25
+L00003|Vauxhall Mokka|2015|80,192 miles|£3.6k|petrol|Automatic|Blue|Leeds Motors|16/10/2026
+L00004|Ford Puma|2021|34,169 miles|£9.1k|Hybrid|manual|Silver|York Autos|04/10/2026
+L00005|FORD Puma|2020|46.1k|£8,573|PETROL|Manual|Blue|Hull Vehicle Sales|2026-09-04
+L00006|Ford Focus|2014|96,088mi|£2.7k|PETROL|M|grey|York Autos|04 Sep 2026
+L00007|Nissan Qashqai|2018|69,206mi|5697|Diesel|manual|Blue|York Autos|16/09/2026
+L00008|Toyota - YARIS|2019|53.8k|GBP 7,123.43|PETROL|Manual|Black|Hull Vehicle Sales|04 Nov 2026
+L00009|nissan - QASHQAI|2015|91077|£4,400|Diesel|M|Silver|Leeds Motors|2026-10-28
+L00010|Vauxhal Corsa|unknown|35,604 miles|£7.8k|petrol|manual|White|Leeds Motors|2026-10-23
+L00011|Vauxhal - ASTRA|2015|88,672 miles|£3.1k|Diesel|Automatic|Blue|Hull Vehicle Sales|20 Sep 2026
+L00012|Vauxhal Astra|2023|39,642 km|£10,724|petrol|A|GREY|York Autos|01/10/2026
+L00013|Bmw X1|2024|16059|£20.2k|Hybrid|Manual|GREY|Hull Vehicle Sales|02/09/2026
+L00014|Bmw 3 Series|2022|30.7k|£16.4k|Diesel|Automatic|Blue|Sheffield Car Centre|2026-10-02
+L00015|Toyta - C-HR|2012|184,069 km|2282|Petrol|M|White|Sheffield Car Centre|30 Oct 2026
+L00016|BMW - 1 SERIES|2018|60,366mi|GBP 9,825.44|Hybrid|Manual|grey|Hull Vehicle Sales|17 Nov 2026
+L00017|Toyta Corolla|2021|39,322 miles|£10,173|Hybrid|manual|Grey|Hull Vehicle Sales|17 Oct 2026
+L00018|nissan - JUKE|2024|16,743 miles|POA|Diesel|Manual|Grey|Leeds Motors|2026-11-24
+L00019|ford Fiesta|2015|90,247mi|4010|Hybrid|M|Black|Leeds Motors|21 Oct 2026
+L00020|Vauxhal - ASTRA|2012|116,584 miles|1790|petrol|Auto|Grey|Leeds Motors|30/10/2026
+L00021|VAUXHALL Mokka|2013|102,744mi|2514|Hybrid|Automatic|Black|Hull Vehicle Sales|23/10/2026
+L00022|Ford - FIESTA|2020|44,685mi|7272|Hybrid|M|Red|York Autos|2026-10-29
+L00023|Vauxhal Mokka|2019|92,720 km|£6.2k|Diesel|M|Blue|Sheffield Car Centre|10 Sep 2026
+L00023|Vauxhal Mokka|2019|92,720 km|£6.2k|Diesel|M|Blue|Sheffield Car Centre|10 Sep 2026
+L00024|Vauxhall Astra|2019|62995|£5.1k|Diesel |M|Black|Sheffield Car Centre|30 Sep 2026
+L00025|nissan Juke|2017|74,809 miles|£5,776|Hybrid|Automatic|Silver|Leeds Motors|10 Nov 2026
+L00025|nissan Juke|2017|74,809 miles|£5,776|Hybrid|Automatic|Silver|Leeds Motors|10 Nov 2026
+L00026|ford - FOCUS|2023|23959|GBP 12,805.29|Hybrid|Auto|Black|York Autos|18/09/2026
+L00027|Toyta C-HR|2020|73,116 km|8641|Diesel|Auto|White|Hull Vehicle Sales|05 Sep 2026
+L00028|Toyota C-HR|2021|44903|GBP 9,022.63|Hybrid|Automatic|Black|York Autos|07 Sep 2026
+L00029|Volkswagen - GOLF|2014|93713|POA|petrol|Automatic|Silver|Sheffield Car Centre|13 Nov 2026
+L00030|Ford Kuga|2021|42,293 miles|POA|Hybrid|manual|GREY|Hull Vehicle Sales|15 Sep 2026
+L00031|Vauxhall - MOKKA|2023||£10.0k|Petrol|Automatic|White|York Autos|15/09/2026
+L00032|TOYOTA - C-HR|2013|174,080 km|GBP 2,842.92|Diesel|Automatic|Blue|Hull Vehicle Sales|18 Oct 2026
+L00033|Toyta C-HR|2016|81671|£5.2k|PETROL|M|Blue|Sheffield Car Centre|03/11/2026
+L00034|TOYOTA Yaris|2012|113.8k|£2.8k|Hybrid|A|Grey|Sheffield Car Centre|2026-11-28
+L00035|Vauxhal Mokka|2015|138,435 km|£3.4k|petrol|manual|GREY|Leeds Motors|23/10/2026
+L00036|Ford  Fiesta|2014|156,814 km|2805|Hybrid|manual|Red|Sheffield Car Centre|03 Oct 2026
+L00037|FORD Fiesta|2014|97,022mi|GBP 2,927.35|petrol|M|Red|Sheffield Car Centre|2026-09-30
+L00038|Vauxhall Corsa|2023||11568|Diesel|M|Silver|Sheffield Car Centre|21 Sep 2026
+L00039|Ford  - KUGA|2014|153,464 km|3304|Petrol|A|GREY|York Autos|14/10/2026
+L00040|volkswagen Polo|2023|27.5k|£15,377|petrol|Manual|grey|Sheffield Car Centre|18 Nov 2026
+L00041|Vauxhal Mokka|2018|62.8k|£5.6k|Diesel |M|Black|York Autos|01 Nov 2026
+L00042|Bmw 3 Series|2021|29,748mi|13636|Hybrid|Automatic|GREY|York Autos|25/09/2026
+L00042|Bmw 3 Series|2021|29,748mi|13636|Hybrid|Automatic|GREY|York Autos|25/09/2026
+L00043|B.M.W 3 Series|2016|84.6k|GBP 7,222.16|PETROL|manual|Grey|York Autos|24 Sep 2026
+L00044|TOYOTA C-HR|2013|103.4k|£3.1k|PETROL|A|grey|Hull Vehicle Sales|2026-10-15
+L00045|NISSAN Qashqai|unknown|177,739 km|£2.7k|PETROL|manual|grey|Hull Vehicle Sales|2026-09-18
+L00046|Toyta Yaris|2019|90,301 km|GBP 6,974.67|PETROL|Automatic|Silver|Leeds Motors|11/10/2026
+L00047|V.W. - GOLF|2012|183,775 km|£3,040|Petrol|Automatic|GREY|Leeds Motors|02/11/2026
+L00048|B.M.W 1 Series|2013|105.4k|£4,560|Diesel|manual|Red|Hull Vehicle Sales|29/11/2026
+L00049|BMW X1|2015|87115|£6,389|Diesel |M|Silver|Hull Vehicle Sales|18 Oct 2026
+L00050|volkswagen Polo|2017|74,918 miles|GBP 6,526.41|petrol|Automatic|Silver|York Autos|2026-09-06
+L00051|BMW - 3 SERIES|2012|115859|£3,697|Hybrid|Automatic|Black|York Autos|05 Sep 2026
+L00052|Volkswagen - TIGUAN|2013|105,755 miles|3164|petrol|M|Blue|Leeds Motors|10 Nov 2026
+L00053|VW Golf|2016|79,421mi|5868|petrol|Manual|White|Leeds Motors|2026-11-06
+L00054|FORD Fiesta|2019|88,013 km|£6,716|Petrol|M|GREY|Sheffield Car Centre|2026-10-28
+L00055|VAUXHALL Astra|2015|147,035 km|3525|Diesel |M|Silver|Hull Vehicle Sales|05 Oct 2026
+L00056|Toyota Yaris|2012|106,867 miles|2339|Petrol|Automatic|Grey|Sheffield Car Centre|21 Sep 2026
+L00057|V.W. Golf|2014|93,281mi|GBP 3,485.16|Hybrid|manual|grey|Sheffield Car Centre|02/11/2026
+L00058|ford Kuga|2013|107.5k|GBP 3,035.16|Diesel |M|Red|Hull Vehicle Sales|27/10/2026
+L00059|Vauxhal Astra|2013|102,943mi|£2.6k|Petrol|manual|Blue|Hull Vehicle Sales|03/10/2026
+L00059|Vauxhal Astra|2013|102,943mi|£2.6k|Petrol|manual|Blue|Hull Vehicle Sales|03/10/2026
+L00060|Ford  Focus|2021|59,705 km|GBP 9,447.44|Hybrid|Auto|White|Hull Vehicle Sales|07 Sep 2026
+L00061|B.M.W X1|2019|59.5k|GBP 9,062.55|Hybrid|Manual|Red|York Autos|2026-10-05
+L00062|Toyota C-HR|2022|25,978mi|11073|Petrol|Manual|Grey|Sheffield Car Centre|09 Oct 2026
+L00063|Volkswagen Tiguan|2024|12,358mi|POA|Petrol|manual|White|Hull Vehicle Sales|07 Nov 2026
+L00064|VAUXHALL - CORSA|2016|121,839 km|3804|Hybrid|Manual|Grey|York Autos|18 Sep 2026
+L00065|Vauxhal Corsa|2017|72043|£4.4k|Hybrid|manual|GREY|Hull Vehicle Sales|08 Nov 2026
+L00066|NISSAN Leaf|2014|157,003 km|GBP 3,667.56|Electric|M|Red|York Autos|2026-11-24
+L00067|ford Focus|2018|62,171 miles|£5,284|PETROL|A|Grey|Hull Vehicle Sales|12/09/2026
+L00068|TOYOTA Corolla|2017|70407|5199|petrol|Manual|Grey|Sheffield Car Centre|14 Nov 2026
+L00069|Bmw 3 Series|2014|97,300mi|£5,201|PETROL|A|Black|Hull Vehicle Sales|18 Nov 2026
+L00070|Bmw - X1|2012|179,224 km|£3.8k|petrol|Auto|grey|York Autos|27/11/2026
+L00071|Toyota C-HR|2023|24.7k|£12.2k|petrol|A|GREY|York Autos|2026-11-23
+L00072|FORD - FIESTA|2022|40.9k|£11,509|Hybrid|Auto|Red|York Autos|03/10/2026
+L00073|TOYOTA Yaris|2022|34,117mi|11543|Hybrid|A|Blue|York Autos|2026-10-29
+L00074|Bmw 3 Series|2024|18,574 miles|GBP 24,483.23|Hybrid|A|White|York Autos|2026-09-25
+L00074|Bmw 3 Series|2024|18,574 miles|GBP 24,483.23|Hybrid|A|White|York Autos|2026-09-25
+L00075|Toyta Corolla|2019|93,463 km|£7,313|Diesel |A|GREY|Leeds Motors|2026-11-16
+L00076|V.W. Polo|2013|111296|3220|Diesel|M|GREY|York Autos|2026-11-13
+L00077|BMW 1 Series|2020|73,708 km|GBP 12,956.14|Hybrid|Auto|Silver|Leeds Motors|14 Sep 2026
+L00078|B.M.W 1 Series|2024|20,186 km|GBP 20,080.80|Diesel |manual|Grey|Sheffield Car Centre|12 Sep 2026
+L00079|Nissan - QASHQAI|2013|99.1k|3188|Hybrid|A|grey|York Autos|2026-11-21
+L00080|ford Fiesta|2018|68.2k|GBP 6,116.25|Diesel|Automatic|Red|Sheffield Car Centre|2026-09-27
+L00081|Volkswagen Golf|2015|86131|GBP 4,334.39|Diesel|Auto|Blue|York Autos|2026-09-06
+L00082|Bmw 1 Series|2024|18,886mi|£24.6k|Petrol|manual|Grey|Hull Vehicle Sales|2026-09-09
+L00083|Ford  Fiesta|2015|133,336 km|£3.4k|Hybrid|Auto|Black|Hull Vehicle Sales|27 Nov 2026
+L00083|Ford  Fiesta|2015|133,336 km|£3.4k|Hybrid|Auto|Black|Hull Vehicle Sales|27 Nov 2026
+L00084|Ford - KUGA|2019|53,034mi|£5,868|Petrol|A|Red|York Autos|25/11/2026
+L00085|nissan - LEAF|2022|36603|GBP 11,663.63|Electric|manual|Silver|Sheffield Car Centre|23 Sep 2026
+L00086|TOYOTA Corolla|2013|107.6k|£3.3k|Hybrid|Manual|White|Sheffield Car Centre|26/10/2026
+L00087|nissan Leaf|2013|100,184mi|£3,316|Electric|A|Grey|Hull Vehicle Sales|22/10/2026
+L00088|Volkswagen - GOLF|2012|113,880mi|£2.9k|Diesel|Manual|Grey|Leeds Motors|2026-09-12
+L00089|nissan Qashqai|2022|47,219 km|12810|Petrol|Automatic|Blue|Hull Vehicle Sales|2026-11-10
+L00090|TOYOTA C-HR|2017|110,729 km|£6.0k|Diesel |Manual|Black|Hull Vehicle Sales|2026-11-08
+L00091|Vauxhal - CORSA|2019|59,255mi|6626|Diesel |manual|Blue|Hull Vehicle Sales|31/10/2026
+L00092|TOYOTA Yaris|2020|50.1k|7746|Diesel |Automatic|GREY|Hull Vehicle Sales|18/09/2026
+L00093|NISSAN Leaf|2018|61,451 miles|£6,385|Electric|Manual|grey|Hull Vehicle Sales|12 Oct 2026
+L00094|V.W. Polo|2022|32.4k|£14.0k|Diesel|manual|Black|Sheffield Car Centre|2026-11-27
+L00095|Ford Fiesta|2024|14.3k|£14,624|petrol|manual|grey|Leeds Motors|06 Sep 2026
+L00096|NISSAN Qashqai|2013|102651|GBP 3,219.73|petrol|Automatic|Black|York Autos|2026-11-20
+L00097|NISSAN Leaf|2017|109,704 km|4854|Electric|Auto|grey|Hull Vehicle Sales|06 Nov 2026
+L00098|Bmw 3 Series|2013|98,408mi|4772|Petrol|A|Grey|Leeds Motors|04 Oct 2026
+L00099|Toyta C-HR|2018|63,639mi|£5,704|Diesel |M|GREY|Sheffield Car Centre|09/10/2026
+L00100|Toyota - YARIS|2017|71486|£5.9k|petrol|M|Black|Hull Vehicle Sales|2026-11-23
+L00101|nissan Juke|2023|22,718 miles|15046|petrol|manual|Silver|York Autos|08/10/2026
+L00102|Bmw - 3 SERIES|2014|94711|POA|petrol|A|Black|York Autos|25/09/2026
+L00103|VW - TIGUAN|2022|30,731mi|GBP 13,951.81|Diesel |A|GREY|Sheffield Car Centre|07/09/2026
+L00104|Ford Puma|2012|111,727 miles|£2,141|Diesel |A|Blue|York Autos|24/11/2026
+L00105|Ford Focus|2022|28,811 miles|£10.0k|Diesel |Manual|grey|Hull Vehicle Sales|10 Nov 2026
+L00106|FORD Focus|2021|39,378 miles|GBP 9,575.57|Hybrid|manual|Black|York Autos|2026-10-13
+L00107|VW Golf|2021|37319|GBP 9,911.20|Diesel |Auto|Grey|Leeds Motors|2026-09-28
+L00108|B.M.W - 1 SERIES|2015|84,570 miles|£6,240|Hybrid|A|GREY|Hull Vehicle Sales|07 Oct 2026
+L00109|ford Kuga|2013|104,263mi|2551|petrol|manual|Grey|Sheffield Car Centre|25 Sep 2026
+L00110|Bmw 3 Series|2013|103.8k|£3,745|Hybrid|manual|Silver|York Autos|18 Oct 2026
+L00110|Bmw 3 Series|2013|103.8k|£3,745|Hybrid|manual|Silver|York Autos|18 Oct 2026
+L00111|NISSAN Leaf|2023|26,090mi|12570|Electric|A|Blue|Leeds Motors|2026-09-29
+L00112|V.W. Golf|2014|104315|£3,848|Hybrid|Manual|Blue|Hull Vehicle Sales|2026-09-29
+L00113|VAUXHALL Mokka|2016|76.4k|GBP 4,092.73|Petrol|Automatic|Black|Leeds Motors|08/10/2026
+L00114|Bmw X1|2020|77,772 km|£10,980|petrol|Automatic|Grey|Hull Vehicle Sales|11/10/2026
+L00115|VW Polo|2023||£13.2k|petrol|manual|Blue|Sheffield Car Centre|29 Oct 2026
+L00116|nissan Juke|unknown|178,524 km|GBP 2,419.66|PETROL|M|Blue|Sheffield Car Centre|04 Nov 2026
+L00117|VW Golf|2017|71.5k|5874|Hybrid|Manual|grey|Hull Vehicle Sales|01/11/2026
+L00117|VW Golf|2017|71.5k|5874|Hybrid|Manual|grey|Hull Vehicle Sales|01/11/2026
+L00118|Volkswagen Polo|2024|18,416 miles|16594|Hybrid|Auto|Blue|Leeds Motors|2026-09-21
+L00119|Bmw 3 Series|2014|150,179 km|4221|petrol|Auto|GREY|Leeds Motors|25/11/2026
+L00120|nissan Qashqai|2012|113.5k|£2,334|Petrol|Manual|White|Leeds Motors|20 Oct 2026
+L00121|BMW 1 Series|2017|123,838 km|£7.6k|Diesel |Manual|White|York Autos|2026-11-23
+L00122|nissan Qashqai|2012|111058|2908|PETROL|manual|grey|Hull Vehicle Sales|31/10/2026
+L00123|Volkswagen Tiguan|2019|54,734 miles|GBP 8,920.73|PETROL|Manual|White|Hull Vehicle Sales|28/11/2026
+L00124|Bmw - 1 SERIES|2017|118,832 km|7555|Diesel|Auto|Grey|Sheffield Car Centre|07/10/2026
+L00125|Ford  - KUGA|2023|19,336 miles|£11,920|Hybrid|Auto|Black|Hull Vehicle Sales|21 Sep 2026
+L00126|Vauxhal Astra|2016|82636|£4,020|petrol|Auto|White|Sheffield Car Centre|04 Sep 2026
+L00127|VAUXHALL - ASTRA|unknown|128,544 km|4139|PETROL|Auto|grey|Leeds Motors|26 Oct 2026
+L00128|Bmw X1|2012|112824|3415|petrol|A|Black|Leeds Motors|2026-10-08
+L00129|nissan Qashqai|2020|50,083mi|£9,310|Diesel|Automatic|Grey|Hull Vehicle Sales|2026-10-19
+L00130|Vauxhall Mokka|2024|18436|13152|Hybrid|Automatic|Silver|Leeds Motors|03 Oct 2026
+L00131|TOYOTA C-HR|2022|33.2k|13133|Diesel|M|Blue|York Autos|08 Sep 2026
+L00132|BMW 1 Series|unknown|86,605 miles|£6.3k|petrol|M|GREY|Leeds Motors|2026-09-11
+L00133|nissan Juke|2012|112545|GBP 2,451.80|Hybrid|M|Black|Hull Vehicle Sales|06 Sep 2026
+L00134|BMW - 3 SERIES|2012|117734|£3.5k|Hybrid|manual|Black|Leeds Motors|07/10/2026
+L00135|B.M.W X1|2022|29.3k|18326|petrol|Automatic|GREY|Hull Vehicle Sales|2026-11-15
+L00136|VW Polo|2020|52,950 miles|£8.4k|Hybrid|Automatic|Red|York Autos|19 Oct 2026
+L00137|Bmw 3 Series|2013|104.1k|£4,732|Petrol|manual|Black|Leeds Motors|2026-10-27
+L00138|nissan Qashqai|2017|72,829mi|£4,947|Diesel |M|GREY|Sheffield Car Centre|2026-11-05
+L00139|Toyta - COROLLA|2016|86531|£5,133|Diesel|Auto|Silver|Sheffield Car Centre|17 Oct 2026
+L00140|Nissan Qashqai|2019|58.2k|8209|Petrol|manual|GREY|Hull Vehicle Sales|10 Nov 2026
+L00141|Volkswagen Golf|2016|80,769mi|£4.6k|Diesel |M|GREY|York Autos|04 Sep 2026
+L00142|TOYOTA C-HR|2014|98.7k|GBP 4,114.45|PETROL|manual|White|York Autos|16 Oct 2026
+L00143|Ford  - FOCUS|2020|72,736 km|8375|petrol|A|Silver|Leeds Motors|22/11/2026
+L00144|Ford  Fiesta|2021|35476|£10,084|Hybrid|M|Blue|Sheffield Car Centre|2026-11-12
+L00145|Vauxhal - CORSA|2024|10,483 miles|£12.0k|PETROL|M|Blue|Sheffield Car Centre|2026-11-28
+L00146|ford Focus|2014|92.2k|£2.9k|Hybrid|Manual|White|Hull Vehicle Sales|20/10/2026
+L00147|nissan - QASHQAI|2023|28385|£14,348|Hybrid|Auto|Red|Leeds Motors|10/09/2026
+L00148|Toyta - C-HR|2024|11,697 miles|£16,561|Hybrid|M|Red|York Autos|14 Nov 2026
+L00149|B.M.W X1|2014|151,796 km|£4,487|Petrol|M|Silver|Hull Vehicle Sales|24/11/2026
+L00150|FORD - FOCUS|2021|42.0k|£9,295|PETROL|M|Red|Leeds Motors|10/11/2026
+L00151|ford Fiesta|2017|73089|GBP 5,576.48|Hybrid|Automatic|White|Leeds Motors|28 Sep 2026
+L00152|nissan Juke|2014|156,814 km|3022|Hybrid|A|Red|York Autos|03 Oct 2026
+L00153|Toyota C-HR|2021|41740|9575|Hybrid|Automatic|White|York Autos|2026-10-09
+L00154|FORD - PUMA|2018|64,599 miles|GBP 6,399.15|Diesel |Auto|Silver|Hull Vehicle Sales|11/11/2026
+L00155|FORD Fiesta|2019|58,541 miles|GBP 6,339.11|Hybrid|M|White|Leeds Motors|03/09/2026
+L00156|volkswagen Polo|unknown|138,879 km|GBP 5,180.09|PETROL|Auto|Silver|York Autos|2026-11-04
+L00156|volkswagen Polo|unknown|138,879 km|GBP 5,180.09|PETROL|Auto|Silver|York Autos|2026-11-04
+L00157|Nissan Qashqai|2022|30369|£10,976|Petrol|manual|GREY|Hull Vehicle Sales|2026-09-25
+L00158|TOYOTA - YARIS|2023|25760|£14.0k|petrol|A|Blue|Leeds Motors|2026-11-22
+L00159|NISSAN Qashqai|2018|63.3k|£6,059|Diesel|Auto|Black|York Autos|11/10/2026
+L00160|VW Tiguan|2015|87,287 miles|3946|petrol|A|Grey|York Autos|2026-09-16
+L00161|Nissan Juke|2013|102,518 miles|2936|Diesel|M|grey|York Autos|2026-10-15
+L00161|Nissan Juke|2013|102,518 miles|2936|Diesel|M|grey|York Autos|2026-10-15
+L00162|FORD Fiesta|2024|16,302 miles|£13.0k|Petrol|Auto|Black|Sheffield Car Centre|2026-11-24
+L00163|volkswagen Tiguan|2013|106,574 miles|2967|Diesel|Manual|Grey|Sheffield Car Centre|2026-10-17
+L00164|FORD Puma|2024|18.4k|12178|petrol|Automatic|Red|Sheffield Car Centre|27/11/2026
+L00165|Ford Focus|2015|90,563 miles|GBP 3,326.80|PETROL|Auto|Grey|York Autos|2026-11-23
+L00166|FORD Fiesta|2017||£4,660|PETROL|A|Blue|Leeds Motors|20 Oct 2026
+L00167|NISSAN - QASHQAI|2017|114,480 km|GBP 4,622.88|Hybrid|M|Black|Hull Vehicle Sales|05/09/2026
+L00168|Toyta - YARIS|2023|25.2k|£12.0k|Diesel|manual|Black|Hull Vehicle Sales|13/09/2026
+L00169|BMW 1 Series|2021|41.1k|POA|Petrol|manual|Grey|Hull Vehicle Sales|2026-10-24
+L00170|TOYOTA Corolla|2018|64,399mi|GBP 6,154.68|Diesel |M|White|Sheffield Car Centre|12 Oct 2026
+L00171|Toyota Yaris|2024|22,514 km|14158|Hybrid|A|Red|Hull Vehicle Sales|2026-11-09
+L00172|B.M.W - X1|2018|100,673 km|GBP 8,056.68|PETROL|Auto|Red|York Autos|2026-11-28
+L00173|FORD Focus|2018|67.6k|6371|Diesel |Manual|Blue|Sheffield Car Centre|03/11/2026
+L00174|Nissan Qashqai|2014|90,554mi|£3,795|PETROL|manual|grey|Hull Vehicle Sales|24 Sep 2026
+L00175|VW Tiguan|2012|110,880mi|2533|Petrol|Manual|Blue|Hull Vehicle Sales|2026-11-17
+L00176|NISSAN Leaf|2021|66,277 km|11336|Electric|manual|White|Hull Vehicle Sales|26 Sep 2026
+L00177|ford Kuga|2014|100,816 miles|3430|Hybrid|Automatic|White|Leeds Motors|29/10/2026
+L00178|Toyta Yaris|unknown|81.2k|POA|Hybrid|manual|Grey|Hull Vehicle Sales|25/10/2026
+L00179|FORD Fiesta|2024|18.8k|GBP 13,790.57|Diesel |Automatic|grey|Sheffield Car Centre|26 Oct 2026
+L00180|TOYOTA Yaris|2021|38997|GBP 10,749.36|Diesel |Manual|grey|Sheffield Car Centre|2026-09-15
+L00181|Toyta Yaris|2013|161,654 km|£3,329|Hybrid|A|Silver|Sheffield Car Centre|2026-10-23
+L00182|Nissan Leaf|2018|101,859 km|£5,893|Electric|Automatic|grey|Hull Vehicle Sales|2026-10-20
+L00183|Nissan Juke|2012|175,797 km|£2.7k|petrol|M|Silver|Leeds Motors|10 Oct 2026
+L00184|ford - FIESTA|2015|86,615mi|£3.5k|PETROL|manual|White|Hull Vehicle Sales|19 Oct 2026
+L00185|TOYOTA C-HR|2022|28.6k|£10,684|Hybrid|Automatic|Red|Sheffield Car Centre|14/11/2026
+L00186|Nissan Juke|2023|26078|£12,403|Petrol|Automatic|GREY|York Autos|2026-11-09
+L00187|V.W. Golf|2022|35.0k|15019|Hybrid|A|Black|Leeds Motors|20 Oct 2026
+L00188|NISSAN Qashqai|2020|77,901 km|POA|Petrol|A|White|Hull Vehicle Sales|22 Sep 2026
+L00189|TOYOTA - C-HR|2019|55,602mi|£7.8k|Hybrid|Automatic|Red|Leeds Motors|2026-10-04
+L00190|B.M.W - 1 SERIES|2024|15,125mi|22472|PETROL|Automatic|Black|Leeds Motors|2026-09-17
+L00191|Toyota - YARIS|2019|57,263 miles|GBP 8,727.71|Hybrid|Auto|GREY|Leeds Motors|13/09/2026
+L00192|Vauxhall Mokka|2015|84,753 miles|£3,124|Petrol|A|Grey|York Autos|18/09/2026
+L00193|Ford  Focus|2018|60715|GBP 4,871.37|Petrol|Auto|White|Sheffield Car Centre|27 Nov 2026
+L00194|Ford Fiesta|2012|179,685 km|GBP 2,487.12|petrol|Automatic|GREY|Sheffield Car Centre|27/09/2026
+L00195|Bmw 3 Series|2023|27983|£20,353|petrol|manual|White|Leeds Motors|02/11/2026
+L00196|FORD Fiesta|2014|98.0k|2972|Hybrid|A|Grey|Leeds Motors|16 Sep 2026
+L00197|nissan Juke|2020|47.2k|GBP 7,637.96|Hybrid|A|grey|Leeds Motors|22 Oct 2026
+L00198|TOYOTA C-HR|2013|169,632 km|£3,232|petrol|Manual|Silver|York Autos|14/10/2026
+L00199|Vauxhal Astra|2021|38894|£8.5k|Diesel|manual|Silver|Hull Vehicle Sales|17/10/2026
+L00200|Nissan - JUKE|2022|25,471mi|GBP 12,844.43|Petrol|A|grey|York Autos|2026-09-26
+L00201|Ford Puma|2024|25,974 km|£14,161|PETROL|Auto|Black|Sheffield Car Centre|23/11/2026
+L00202|B.M.W X1|2016|83,989mi|£6,227|Diesel |manual|Red|Leeds Motors|2026-11-09
+L00203|BMW - 1 SERIES|2014|92840|£4,584|Petrol|Auto|Black|Hull Vehicle Sales|02/09/2026
+L00204|BMW 1 Series|2015|143,508 km|£5,341|petrol|A|Red|Hull Vehicle Sales|09/10/2026
+L00205|Bmw X1|2016||£6,469|Diesel |manual|GREY|Sheffield Car Centre|09 Nov 2026
+L00206|Toyta Corolla|2022|31.1k|GBP 11,867.16|Diesel |Manual|grey|York Autos|2026-10-30
+L00207|Bmw 1 Series|2022|30.3k|15959|Petrol|manual|GREY|Sheffield Car Centre|12 Nov 2026
+L00208|Vauxhal Mokka|2024|28,535 km|11625|petrol|manual|Silver|Sheffield Car Centre|19/09/2026
+L00208|Vauxhal Mokka|2024|28,535 km|11625|petrol|manual|Silver|Sheffield Car Centre|19/09/2026
+L00209|Ford  Puma|2017|71,465mi|£4.3k|PETROL|Automatic|Grey|Sheffield Car Centre|2026-09-11
+L00210|VAUXHALL Astra|2012|110,451mi|£2,133|Hybrid|Manual|GREY|Hull Vehicle Sales|2026-11-17
+L00211|Bmw 3 Series|2019|59,767 miles|11218|PETROL|A|grey|Hull Vehicle Sales|02/11/2026
+L00212|BMW - X1|2013|104.6k|£3,950|Diesel |manual|Blue|York Autos|22/11/2026
+L00213|B.M.W - X1|2018|97,505 km|£9.4k|Hybrid|Manual|GREY|York Autos|30/10/2026
+L00214|NISSAN - QASHQAI|2021|59,222 km|£9,925|petrol|M|Black|Sheffield Car Centre|01/11/2026
+L00215|B.M.W 3 Series|2014|155,974 km|5160|Hybrid|manual|GREY|Leeds Motors|23 Nov 2026
+L00216|VW Tiguan|2023|33,528 km|£17.2k|Diesel |Manual|grey|Leeds Motors|2026-10-24
+L00217|Toyota Corolla|2019|96,449 km|£8.7k|PETROL|manual|Red|Sheffield Car Centre|21/10/2026
+L00218|Toyta Yaris|2023|42,630 km|£15.0k|Hybrid|manual|Red|York Autos|08 Oct 2026
+L00219|NISSAN Qashqai|2018|109,839 km|£6.8k|Hybrid|A|grey|Sheffield Car Centre|2026-10-11
+L00220|Volkswagen - POLO|2015|84,882mi|£4,116|petrol|M|Blue|Hull Vehicle Sales|01/11/2026
+L00221|NISSAN Juke|2021|70,144 km|£9.0k|Diesel|Auto|GREY|Sheffield Car Centre|24/09/2026
+L00222|NISSAN Juke|2024|33,002 km|15327|Diesel |manual|White|York Autos|2026-11-09
+L00223|FORD - FIESTA|2023|25,798 miles|13019|Diesel |M|GREY|Sheffield Car Centre|22 Oct 2026
+L00224|VW - GOLF|2018|112,625 km|£6.7k|Petrol|manual|grey|Hull Vehicle Sales|07 Sep 2026
+L00225|Volkswagen Tiguan|2023|24,262 miles|GBP 17,456.44|Hybrid|manual|Black|Leeds Motors|12/09/2026
+L00226|VAUXHALL - MOKKA|2023|34,184 km|GBP 10,421.33|Hybrid|Automatic|Grey|Sheffield Car Centre|30 Oct 2026
+L00227|V.W. - TIGUAN|2021|37.1k|12870|PETROL|Automatic|GREY|Sheffield Car Centre|2026-09-15
+L00228|Toyta Yaris|2020|50.8k|£7,696|Diesel|M|White|Leeds Motors|11 Nov 2026
+L00229|Toyta Yaris|2017|67809|GBP 5,784.57|Hybrid|Automatic|GREY|Hull Vehicle Sales|03/11/2026
+L00230|VW Golf|2012|111.7k|£3.2k|Petrol|A|grey|York Autos|2026-11-14
+L00231|VW Golf|2012|113,868mi|POA|petrol|M|White|York Autos|2026-09-11
+L00232|nissan - JUKE|2016|76,652 miles|4089|petrol|manual|Blue|Hull Vehicle Sales|13/09/2026
+L00233|B.M.W 1 Series|2018|98,298 km|£9.0k|Diesel|M|Grey|Leeds Motors|12/09/2026
+L00234|BMW 1 Series|2022||GBP 14,679.63|Diesel|Manual|Blue|Sheffield Car Centre|2026-11-07
+L00235|Toyota Corolla|2019|62.8k|GBP 7,687.57|petrol|manual|Silver|Leeds Motors|04 Sep 2026
+L00236|BMW 3 Series|2014|92680|GBP 5,173.93|Hybrid|A|White|Sheffield Car Centre|11 Sep 2026
+L00237|Bmw 1 Series|2015|88066|£6,356|Diesel|Auto|grey|Hull Vehicle Sales|2026-11-13
+L00238|TOYOTA Yaris|2017|73089|£5.5k|petrol|manual|Silver|Sheffield Car Centre|28/10/2026
+L00239|Bmw 3 Series|2012|112,007 miles|£3.4k|PETROL|manual|Black|Leeds Motors|2026-10-10
+L00240|Bmw X1|2016|123,719 km|7081|petrol|Automatic|Blue|Sheffield Car Centre|2026-10-23
+L00241|Ford Fiesta|2020|49024|£7.7k|Petrol|M|Red|York Autos|2026-11-13
+L00242|ford Focus|2022|53,529 km|£11.7k|Hybrid|A|GREY|York Autos|01 Oct 2026
+L00243|Bmw X1|2023||£19.8k|Hybrid|Auto|Grey|York Autos|2026-11-06
+L00244|Toyota C-HR|2017|70,410 miles|POA|Petrol|M|Silver|Sheffield Car Centre|07 Nov 2026
+L00245|Toyta C-HR|2023|20.9k|GBP 14,206.87|petrol|A|GREY|Sheffield Car Centre|09 Oct 2026
+L00246|Toyta C-HR|2021|39,947 miles|£10.7k|Hybrid|A|White|York Autos|13 Oct 2026
+L00247|TOYOTA Corolla|2020|78,150 km|GBP 8,987.02|Petrol|Auto|GREY|York Autos|22/10/2026
+L00248|volkswagen Polo|2017|115,527 km|£6.1k|PETROL|Manual|Red|Hull Vehicle Sales|07 Sep 2026
+L00249|BMW 1 Series|2022|33,015mi|£17.2k|Hybrid|Auto|Black|Hull Vehicle Sales|2026-11-28
+L00250|ford - PUMA|2016|79.4k|£4.3k|Hybrid|Manual|Blue|Hull Vehicle Sales|28 Sep 2026
+L00251|Toyta Yaris|2017|77,750 miles|6346|Diesel|Auto|Red|Leeds Motors|04/11/2026
+L00252|Volkswagen - TIGUAN|2016|75.3k|4682|PETROL|M|White|York Autos|2026-11-23
+L00253|Ford Kuga|2022|48,807 km|GBP 11,634.35|PETROL|A|grey|Leeds Motors|2026-11-11
+L00254|Volkswagen Golf|2020|48,124 miles|10407|petrol|Automatic|White|Hull Vehicle Sales|2026-10-22
+L00255|Vauxhal - MOKKA|2016|86,419mi|£3,771|Diesel|Automatic|Red|Hull Vehicle Sales|27/10/2026
+L00255|Vauxhal - MOKKA|2016|86,419mi|£3,771|Diesel|Automatic|Red|Hull Vehicle Sales|27/10/2026
+L00256|Ford Kuga|2015|152,259 km|£3,141|Petrol|M|Blue|York Autos|05/10/2026
+L00257|nissan Juke|2021|37759|£8,908|Hybrid|A|White|Hull Vehicle Sales|06/10/2026
+L00258|VW Polo|2018|107,769 km|£6.5k|Diesel|Auto|GREY|York Autos|2026-11-05
+L00258|VW Polo|2018|107,769 km|£6.5k|Diesel|Auto|GREY|York Autos|2026-11-05
+L00259|BMW X1|2018|68,383mi|£9,347|Petrol|Auto|Black|Sheffield Car Centre|10/10/2026
+L00260|Vauxhal - MOKKA|2014|94353|£3.2k|Hybrid|manual|GREY|Hull Vehicle Sales|03/11/2026
+L00261|Vauxhal - CORSA|2015|86384|GBP 2,785.68|Diesel|A|grey|Sheffield Car Centre|10 Sep 2026
+L00262|NISSAN Leaf|2012|112,152mi|£2.4k|Electric|Auto|White|Leeds Motors|2026-11-28
+L00263|TOYOTA Yaris|2014||GBP 3,191.45|petrol|A|Black|Hull Vehicle Sales|26/10/2026
+L00264|FORD - FIESTA|2016|82.9k|3937|Hybrid|Auto|Red|Leeds Motors|17 Sep 2026
+L00265|NISSAN Juke|unknown|27,258 km|£15,112|Hybrid|manual|Red|Sheffield Car Centre|2026-09-22
+L00266|Bmw X1|2013|108.7k|4778|Hybrid|A|GREY|Sheffield Car Centre|2026-09-20
+L00267|Toyta C-HR|2017|75,771mi|6422|Hybrid|Automatic|GREY|Leeds Motors|2026-09-10
+L00268|TOYOTA - C-HR|2019|53.8k|GBP 6,850.68|Diesel |Manual|Grey|Hull Vehicle Sales|05 Sep 2026
+L00269|B.M.W X1|2014|153,392 km|4615|Diesel |Auto|GREY|Sheffield Car Centre|08/09/2026
+L00270|Ford  Fiesta|2021|37,887mi|9201|PETROL|A|Black|Sheffield Car Centre|06/10/2026
+L00271|Toyta Corolla|2018|63.2k|£6.5k|Hybrid|manual|Black|Leeds Motors|12/10/2026
+L00272|Nissan Juke|2018|62203|6172|petrol|Manual|grey|York Autos|01/11/2026
+L00273|Toyota - YARIS|2014|96,824mi|GBP 3,797.46|Petrol|Auto|Black|Leeds Motors|02 Oct 2026
+L00274|VW Polo|2018|62.6k|GBP 7,116.63|Hybrid|Automatic|Red|Hull Vehicle Sales|29/10/2026
+L00275|Vauxhall - ASTRA|2021|36.4k|£7.7k|Hybrid|A|Silver|Leeds Motors|18 Sep 2026
+L00276|B.M.W 1 Series|2019||£10,453|Hybrid|Auto|White|Sheffield Car Centre|14 Sep 2026
+L00277|Vauxhall Astra|2020|52,790mi|£6,176|Diesel |A|Blue|Leeds Motors|2026-10-26
+L00278|V.W. Golf|2013|105002|3262|Diesel|Auto|Silver|Leeds Motors|12 Nov 2026
+L00279|Vauxhal Mokka|2016|79573|£3.7k|PETROL|manual|White|York Autos|2026-09-13
+L00280|BMW X1|2021|41.4k|£15.3k|Hybrid|A|Blue|Sheffield Car Centre|24/11/2026
+L00281|TOYOTA C-HR|2018|106,391 km|£7,566|Diesel |manual|GREY|Sheffield Car Centre|13 Oct 2026
+L00282|Toyota C-HR|2019|93,737 km|£7.4k|PETROL|Automatic|grey|Leeds Motors|22 Oct 2026
+L00283|NISSAN Leaf|2017|70,748 miles|£5,159|Electric|Auto|Red|Hull Vehicle Sales|2026-09-17
+L00284|Ford  - FIESTA|2022|33.6k|POA|petrol|Manual|Grey|York Autos|2026-10-04
+L00285|ford Puma|2013|109,066mi|GBP 2,300.23|Diesel|manual|Black|York Autos|2026-11-21
+L00286|nissan - JUKE|2014|152,584 km|3589|Diesel|M|Black|Sheffield Car Centre|31/10/2026
+L00286|nissan - JUKE|2014|152,584 km|3589|Diesel|M|Black|Sheffield Car Centre|31/10/2026
+L00287|Toyta Yaris|2021|45,332mi|POA|Hybrid|Manual|Grey|Leeds Motors|29/09/2026
+L00288|Bmw - X1|2022|26859|GBP 18,257.59|petrol|Automatic|Red|York Autos|18/09/2026
+L00289|Volkswagen Tiguan|2013|97,190 miles|£3,324|Diesel|Automatic|Grey|Leeds Motors|09/10/2026
+L00290|VAUXHALL - ASTRA|2018|58502|5289|Hybrid|Auto|GREY|Leeds Motors|2026-09-11
+L00291|Vauxhal Corsa|2014||£2,687|PETROL|M|grey|Sheffield Car Centre|2026-09-03
+L00292|Toyta C-HR|2013|170,830 km|GBP 2,660.00|Hybrid|A|grey|York Autos|21/11/2026
+L00293|VAUXHALL Corsa|2022|26.6k|£10,213|Diesel|Manual|Blue|York Autos|12 Nov 2026
+L00294|VAUXHALL Astra|2022|33520|£9,131|Diesel |Auto|grey|Sheffield Car Centre|25 Sep 2026
+L00295|Toyota Corolla|2023|23,927mi|15582|Diesel |Auto|Grey|York Autos|14 Nov 2026
+L00296|Vauxhal Mokka|2019|55,880mi|5346|Hybrid|Manual|grey|York Autos|2026-10-26
+L00297|Volkswagen Golf|2020|43,657mi|GBP 11,086.77|Diesel |Auto|grey|Leeds Motors|27 Nov 2026
+L00298|BMW X1|2018|68171|£8,758|Diesel |Automatic|Blue|Sheffield Car Centre|13/10/2026
+L00299|Toyota Corolla|2022|35,754mi|12637|Hybrid|A|grey|Sheffield Car Centre|04 Sep 2026
+L00300|Volkswagen - TIGUAN|2021|39,992 miles|£12.7k|Diesel|manual|Silver|Leeds Motors|2026-11-14
+L00301|VW Polo|2013|103722|£3,049|Petrol|M|Black|York Autos|13/09/2026
+L00302|Toyota - C-HR|2015|92,404 miles|£4,661|Diesel|manual|Black|Leeds Motors|23 Oct 2026
+L00303|ford Kuga|2022|52,025 km|£10.0k|Hybrid|A|Silver|Leeds Motors|02 Nov 2026
+L00304|FORD Fiesta|2022|33.8k|£11.0k|PETROL|manual|Silver|Leeds Motors|03/10/2026
+L00305|B.M.W - 1 SERIES|2022|31.6k|£15.6k|Diesel|M|White|Hull Vehicle Sales|29/09/2026
+L00306|Ford  - KUGA|2012|112179|£2.4k|Diesel |M|GREY|York Autos|27/11/2026
+L00307|Volkswagen Tiguan|2013|103.2k|GBP 3,796.48|Hybrid|A|Blue|Hull Vehicle Sales|15 Nov 2026
+L00308|BMW - X1|2020|51,093 miles|GBP 11,420.78|PETROL|Manual|Blue|York Autos|11/09/2026
+L00309|TOYOTA Yaris|2024|13.7k|16218|Diesel |manual|Grey|Sheffield Car Centre|2026-10-01
+L00310|NISSAN Qashqai|2020|50421|£7,948|petrol|Manual|GREY|York Autos|09/10/2026
+L00311|Toyta Yaris|2024|17,481 km|£13,996|Petrol|Manual|Blue|Sheffield Car Centre|28 Sep 2026
+L00312|FORD Focus|2020|48114|£8.0k|Diesel |M|Silver|Sheffield Car Centre|29/10/2026
+L00313|Volkswagen Tiguan|2013||3074|Petrol|manual|grey|Leeds Motors|2026-09-25
+L00314|TOYOTA Yaris|2024|17095|£17,038|Hybrid|Manual|Red|York Autos|24/11/2026
+L00315|Bmw - 1 SERIES|2016|73,996 miles|£7,558|PETROL|Automatic|Red|Leeds Motors|2026-10-04
+L00316|Bmw 3 Series|2019|55.8k|11838|Hybrid|Automatic|GREY|Sheffield Car Centre|2026-10-29
+L00317|BMW X1|2024|16.9k|GBP 20,151.46|petrol|Automatic|Blue|Sheffield Car Centre|21/09/2026
+L00318|Volkswagen - GOLF|2021|64,905 km|10767|Diesel |M|Black|Leeds Motors|11 Oct 2026
+L00319|Vauxhall Astra|2015|92.5k|GBP 3,427.68|PETROL|M|Silver|York Autos|25/10/2026
+L00320|Bmw X1|2021|39,022mi|£14,269|Hybrid|manual|Silver|Leeds Motors|10/09/2026
+L00321|Ford Puma|2024||£14.8k|Petrol|A|Grey|Sheffield Car Centre|29 Nov 2026
+L00321|Ford Puma|2024||£14.8k|Petrol|A|Grey|Sheffield Car Centre|29 Nov 2026
+L00322|B.M.W X1|unknown|45,239 miles|13842|Diesel|A|Black|Hull Vehicle Sales|2026-11-26
+L00323|FORD - FIESTA|2017|73,286 miles|£5.2k|Diesel |Automatic|Silver|Leeds Motors|2026-10-23
+L00324|Vauxhall Corsa|2020|45.8k|£7.1k|Hybrid|Automatic|Grey|York Autos|2026-10-28
+L00325|ford Kuga|2018|97,970 km|£6,353|Petrol|Auto|Silver|Hull Vehicle Sales|12/09/2026
+L00326|Nissan - LEAF|2014|100,016mi|£3,751|Electric|M|Silver|Sheffield Car Centre|01/09/2026
+L00326|Nissan - LEAF|2014|100,016mi|£3,751|Electric|M|Silver|Sheffield Car Centre|01/09/2026
+L00327|Nissan - JUKE|2015|84.1k|GBP 3,920.42|Hybrid|Automatic|GREY|Leeds Motors|26 Oct 2026
+L00328|NISSAN Qashqai|2023|33746|12940|Hybrid|manual|Blue|Hull Vehicle Sales|14 Sep 2026
+L00329|NISSAN Leaf|2018|66066|6988|Electric|A|Grey|York Autos|19/10/2026
+L00330|ford Kuga|2019|58448|GBP 7,403.75|Hybrid|M|Blue|Leeds Motors|30/10/2026
+L00331|Vauxhall - ASTRA|2016|83,644mi|4280|Hybrid|Auto|Black|Hull Vehicle Sales|17 Oct 2026
+L00332|volkswagen Tiguan|2019||GBP 7,725.68|Hybrid|Automatic|White|York Autos|30 Sep 2026
+L00333|Volkswagen Polo|2022|29136|£12,503|Hybrid|Auto|Red|Hull Vehicle Sales|12/09/2026
+L00334|Ford Focus|2012|111629|GBP 2,632.63|Diesel|Manual|Black|Hull Vehicle Sales|2026-11-11
+L00335|Bmw X1|2013|109485|3922|Hybrid|manual|GREY|York Autos|14/11/2026
+L00336|NISSAN - JUKE|2012|111909|GBP 2,461.03|PETROL|M|Blue|Sheffield Car Centre|29/10/2026
+L00337|TOYOTA Yaris|2015|81,314 miles|£4,325|Diesel|manual|White|York Autos|20/09/2026
+L00338|BMW X1|2024|15,875mi|£24.2k|Petrol|Auto|grey|Hull Vehicle Sales|2026-10-24
+L00339|Volkswagen - POLO|2016|125,521 km|£5.0k|Petrol|Automatic|Blue|Hull Vehicle Sales|2026-09-20
+L00340|Vauxhall Astra|2021|37,021mi|8014|Petrol|Manual|grey|Sheffield Car Centre|09 Nov 2026
+L00341|VAUXHALL Mokka|2018|63,435mi|GBP 4,913.95|PETROL|manual|grey|Sheffield Car Centre|2026-10-12
+L00342|VW Polo|2019|55916|GBP 8,938.16|Petrol|Manual|GREY|York Autos|04 Oct 2026
+L00343|Volkswagen Golf|2019|56,724 miles|£8.1k|Hybrid|Manual|White|Leeds Motors|2026-11-26
+L00344|Bmw 3 Series|2013|102,217 miles|GBP 4,289.70|PETROL|M|White|York Autos|2026-09-20
+L00345|BMW 1 Series|2024|17,075 miles|£24,645|Petrol|Automatic|White|Hull Vehicle Sales|2026-11-08
+L00346|FORD Kuga|2018|101,196 km|£4.9k|Diesel|manual|Grey|Hull Vehicle Sales|30 Sep 2026
+L00346|FORD Kuga|2018|101,196 km|£4.9k|Diesel|manual|Grey|Hull Vehicle Sales|30 Sep 2026
+L00347|Ford Puma|2023|28.9k|10763|petrol|M|GREY|Leeds Motors|14 Sep 2026
+L00348|VW Polo|2016|79,972mi|£5.1k|Hybrid|M|Black|York Autos|19 Oct 2026
+L00349|Vauxhal Corsa|2021|38423|£8.5k|Hybrid|Auto|Blue|Sheffield Car Centre|2026-10-01
+L00350|Toyta - YARIS|2021|40,523 miles|£9.6k|Hybrid|Auto|grey|Sheffield Car Centre|2026-10-25
+L00351|Toyta Yaris|2012|111,844mi|£2,880|Hybrid|Manual|White|Leeds Motors|03/10/2026
+L00352|nissan Qashqai|2020|44554|GBP 8,679.21|Petrol|M|Grey|Hull Vehicle Sales|2026-11-23
+L00353|VAUXHALL Mokka|2021|43.4k|7667|Diesel|M|GREY|Hull Vehicle Sales|2026-11-12
+L00354|VW - TIGUAN|2013|101032|£3.5k|Diesel|Auto|Silver|Hull Vehicle Sales|2026-10-16
+L00355|FORD Fiesta|2012|172,399 km|£2,281|Diesel|Automatic|Silver|Hull Vehicle Sales|20/10/2026
+L00356|FORD Focus|2024|11.6k|£13,503|Diesel |Manual|White|Sheffield Car Centre|29 Sep 2026
+L00357|Toyota - YARIS|2015|91178|£3,877|Hybrid|Auto|White|York Autos|2026-11-08
+L00358|TOYOTA Corolla|2014|93,537 miles|£3,886|Diesel |Automatic|Red|Hull Vehicle Sales|2026-09-29
+L00359|B.M.W X1|2023||£21.2k|Diesel|A|GREY|Sheffield Car Centre|02 Oct 2026
+L00360|Volkswagen - POLO|2022|30,399mi|GBP 11,968.19|Hybrid|M|Grey|Hull Vehicle Sales|12 Sep 2026
+L00361|VW Tiguan|2024|19,362 miles|GBP 20,395.33|Petrol|A|Red|Sheffield Car Centre|07/11/2026
+L00362|Vauxhal - MOKKA|2013|102,543mi|£2,689|petrol|M|Blue|York Autos|2026-09-28
+L00363|Bmw - 3 SERIES|2013|103.2k|GBP 3,921.55|Petrol|Automatic|grey|Hull Vehicle Sales|2026-11-23
+L00364|Ford Fiesta|2018|102,567 km|£5.8k|petrol|manual|grey|Hull Vehicle Sales|20 Nov 2026
+L00365|Ford Kuga|2013|170,653 km|2997|Diesel |Auto|Silver|Leeds Motors|2026-10-12
+L00366|nissan Leaf|2015||£4.4k|Electric|manual|Silver|York Autos|09 Oct 2026
+L00367|Ford  Kuga|2024|12.5k|£15,142|Diesel |M|White|Hull Vehicle Sales|12 Oct 2026
+L00368|nissan Leaf|2017|67.6k|GBP 5,125.89|Electric|Automatic|Black|Sheffield Car Centre|2026-09-22
+L00369|VAUXHALL - ASTRA|2014|95307|GBP 2,732.49|PETROL|Auto|Black|York Autos|03 Nov 2026
+L00370|Nissan Juke|2019|57,331 miles|£7,756|Petrol|Auto|White|Hull Vehicle Sales|30 Oct 2026
+L00371|Bmw 1 Series|2012|112162|GBP 3,548.00|petrol|manual|Blue|Hull Vehicle Sales|2026-11-11
+L00371|Bmw 1 Series|2012|112162|GBP 3,548.00|petrol|manual|Blue|Hull Vehicle Sales|2026-11-11
+L00372|VAUXHALL Mokka|2013|104,716 miles|2713|PETROL|A|White|Sheffield Car Centre|2026-11-03
+L00373|VAUXHALL Astra|2023|18,712mi|£9,695|Diesel|Auto|Silver|York Autos|26 Sep 2026
+L00374|Ford Fiesta|2019|55,556mi|6083|Hybrid|manual|Blue|Hull Vehicle Sales|2026-10-31
+L00375|VW Golf|2020|47.1k|GBP 8,374.17|petrol|A|Grey|Hull Vehicle Sales|13/11/2026
+L00376|FORD Fiesta|2017|70160|£4,270|PETROL|A|Silver|York Autos|12 Nov 2026
+L00377|V.W. Polo|2020|51161|GBP 8,537.34|Petrol|M|GREY|York Autos|10 Sep 2026
+L00378|BMW 3 Series|2022|45,311 km|£13,965|Hybrid|Auto|Black|Leeds Motors|28/10/2026
+L00379|Vauxhall Mokka|2022|30647|GBP 10,607.34|PETROL|A|Blue|Leeds Motors|05 Nov 2026
+L00380|VW Polo|2018|61,824 miles|£6,211|Diesel|M|Black|Sheffield Car Centre|18 Sep 2026
+L00381|Toyota Corolla|2012|112986|2507|Hybrid|Auto|White|Sheffield Car Centre|06 Sep 2026
+L00382|ford Fiesta|2015|91.7k|GBP 3,120.80|petrol|Automatic|Silver|Hull Vehicle Sales|07/09/2026
+L00383|Vauxhal Corsa|2014|97,896 miles|£2.9k|Petrol|A|Blue|Hull Vehicle Sales|2026-11-19
+L00384|Toyta C-HR|2013|171,419 km|£2.7k|Diesel |M|Silver|York Autos|04 Nov 2026
+L00385|Toyota Yaris|2018|100,065 km|£5,891|PETROL|Manual|GREY|Hull Vehicle Sales|16 Nov 2026
+L00386|Nissan Qashqai|2022|33,092mi|GBP 10,473.10|PETROL|manual|Silver|Leeds Motors|10 Nov 2026
+L00387|TOYOTA C-HR|2012|113537|GBP 2,894.18|Petrol|Auto|Black|Leeds Motors|2026-09-12
+L00388|nissan - JUKE|2022|31816|£13.0k|Hybrid|Auto|Blue|Sheffield Car Centre|17 Oct 2026
+L00389|FORD Fiesta|2020|74,747 km|£7.1k|Hybrid|manual|Red|Leeds Motors|06 Sep 2026
+L00390|Vauxhall Astra|2013|106,325 miles|2255|Petrol|Manual|Grey|York Autos|26/11/2026
+L00391|NISSAN Qashqai|2018|63,879 miles|GBP 5,472.86|petrol|A|White|Sheffield Car Centre|2026-10-29
+L00392|B.M.W 1 Series|2019|57993|11910|petrol|A|Silver|Sheffield Car Centre|03/10/2026
+L00393|B.M.W 3 Series|2017|121,716 km|GBP 7,476.57|Petrol|Automatic|Blue|Hull Vehicle Sales|18 Oct 2026
+L00394|Toyota C-HR|2012|117,697 miles|£2,883|Diesel |Manual|GREY|Sheffield Car Centre|24 Sep 2026
+L00395|VW - TIGUAN|2014|94,257 miles|3482|Hybrid|Manual|grey|Sheffield Car Centre|21 Sep 2026
+L00396|BMW - X1|2021|40,823 miles|GBP 13,202.70|Diesel|M|Grey|Leeds Motors|11/11/2026
+L00397|Nissan Leaf|2024|20,209 miles|GBP 16,061.66|Electric|manual|Silver|Hull Vehicle Sales|22/10/2026
+L00398|nissan Qashqai|2021|61,330 km|GBP 11,099.39|Hybrid|A|grey|Leeds Motors|2026-09-22
+L00399|nissan Juke|2024|20,072 miles|£16,716|Diesel|manual|Grey|York Autos|02 Sep 2026
+L00400|Bmw - 1 SERIES|2019|57066|GBP 10,198.36|Hybrid|Auto|grey|York Autos|09 Oct 2026
+L00401|B.M.W X1|2015|86.9k|£6.5k|Diesel |A|GREY|Hull Vehicle Sales|2026-11-16
+L00402|Toyota Corolla|2024|18.2k|£18,316|Petrol|manual|Blue|Leeds Motors|2026-09-01
+L00403|B.M.W X1|2019|58.5k|10696|Diesel |manual|grey|York Autos|2026-09-14
+L00404|V.W. Tiguan|2013|106,174mi|GBP 3,045.78|Diesel |Manual|White|Sheffield Car Centre|20/09/2026
+L00405|NISSAN Qashqai|2012|180,438 km|£2,470|Hybrid|manual|Black|Hull Vehicle Sales|17/11/2026
+L00406|B.M.W - X1|2015|89141|GBP 5,391.83|Hybrid|Automatic|GREY|Sheffield Car Centre|29/09/2026
+L00407|TOYOTA - YARIS|2022|32162|GBP 11,216.00|Petrol|A|Black|Hull Vehicle Sales|2026-10-14
+L00408|Toyta Yaris|2023|22.8k|£14.9k|Diesel|Automatic|Silver|Sheffield Car Centre|01/11/2026
+L00409|BMW - 1 SERIES|2024|11.0k|GBP 19,049.57|Hybrid|Manual|grey|Sheffield Car Centre|2026-09-11
+L00410|Ford Focus|2017|71866|POA|Hybrid|Automatic|White|Leeds Motors|2026-11-14
+L00411|Volkswagen - POLO|2016|87,699mi|GBP 4,550.57|Petrol|Manual|Silver|Leeds Motors|2026-10-07
+L00412|Vauxhall Astra|2020|50.0k|£7.6k|Hybrid|A|Blue|Hull Vehicle Sales|17 Nov 2026
+L00413|Ford  Focus|2012|111,335 miles|GBP 2,113.37|Petrol|M|Silver|Sheffield Car Centre|19/09/2026
+L00414|B.M.W 1 Series|2012||£3.9k|Diesel|Auto|GREY|Leeds Motors|21 Oct 2026
+L00415|TOYOTA Corolla|2012||£3,021|Hybrid|M|Blue|Sheffield Car Centre|24 Nov 2026
+L00416|Toyota - C-HR|2017|114,601 km|5028|Hybrid|manual|Silver|Leeds Motors|2026-10-29
+L00417|FORD Focus|2016|85,763mi|£4.4k|PETROL|M|Black|Sheffield Car Centre|22 Oct 2026
+L00418|Ford Focus|2022|29,172mi|9532|Hybrid|M|Black|York Autos|12 Nov 2026
+L00419|Toyta C-HR|2022|36.6k|£13.5k|Diesel |Auto|GREY|Sheffield Car Centre|01/11/2026
+L00420|VAUXHALL Corsa|2021|41.9k|GBP 8,816.99|Hybrid|M|Red|Sheffield Car Centre|24 Oct 2026
+L00421|TOYOTA C-HR|2014|94,214 miles|3209|Diesel|Auto|Grey|Leeds Motors|29/11/2026
+L00422|Toyta C-HR|2012|108,035 miles|2628|Petrol|manual|White|Leeds Motors|2026-11-20
+L00423|Toyota Yaris|2014|95.9k|£3,304|PETROL|manual|Black|York Autos|09/09/2026
+L00424|nissan Qashqai|2020|44,068 miles|£8.0k|petrol|M|Black|Sheffield Car Centre|16/09/2026
+L00425|Volkswagen Tiguan|2021|35,932mi|£10,318|petrol|Automatic|grey|Hull Vehicle Sales|27/11/2026
+L00426|Nissan Leaf|2018|105,954 km|£6.7k|Electric|Automatic|Grey|Leeds Motors|18 Nov 2026
+L00427|Bmw 1 Series|2015|84,350mi|£6.6k|PETROL|Auto|grey|Hull Vehicle Sales|19 Oct 2026
+L00428|BMW 1 Series|2024|15,903mi|£22,654|PETROL|Automatic|White|York Autos|2026-09-07
+L00428|BMW 1 Series|2024|15,903mi|£22,654|PETROL|Automatic|White|York Autos|2026-09-07
+L00429|ford Puma|2019|55.0k|£7.6k|Hybrid|A|Silver|Leeds Motors|08 Oct 2026
+L00430|Toyta Corolla|2016|77,445mi|GBP 5,452.38|Petrol|Manual|Red|Hull Vehicle Sales|16 Oct 2026
+L00431|B.M.W 3 Series|2023|25363|GBP 18,833.03|Diesel|Manual|Grey|Sheffield Car Centre|15/09/2026
+L00432|VAUXHALL - ASTRA|2012||£2.1k|petrol|Manual|GREY|Sheffield Car Centre|25 Nov 2026
+L00433|VAUXHALL Corsa|2017|70,038mi|4790|petrol|A|Black|Leeds Motors|28 Oct 2026
+L00434|FORD - PUMA|2012|107.7k|£2.5k|Hybrid|A|White|York Autos|07 Sep 2026
+L00435|Toyta Yaris|2018|65,672 miles|£7.3k|petrol|A|grey|Hull Vehicle Sales|2026-11-27
+L00436|Ford  Fiesta|2014|153,302 km|£3,450|Petrol|Automatic|Silver|Hull Vehicle Sales|06/09/2026
+L00437|Vauxhal Mokka|2012|183,532 km|GBP 2,074.89|Diesel|Auto|Blue|Sheffield Car Centre|24/10/2026
+L00438|FORD - PUMA|2019|86,932 km|GBP 6,129.87|Hybrid|manual|Red|Leeds Motors|2026-10-04
+L00439|VW Golf|2018|66,870mi|GBP 7,604.57|Hybrid|Manual|Blue|Leeds Motors|2026-10-07
+L00440|ford Focus|2016|127,841 km|£4.2k|Diesel |manual|Grey|Leeds Motors|2026-10-18
+L00441|Toyta Corolla|2023|20.0k|POA|Diesel|M|White|Hull Vehicle Sales|14/11/2026
+L00442|BMW X1|2017|116,119 km|£7.9k|Hybrid|Auto|Grey|Sheffield Car Centre|2026-09-29
+L00443|VW Polo|2019|54984|£8.0k|petrol|manual|GREY|Sheffield Car Centre|2026-11-16
+L00444|Volkswagen Tiguan|2019|51,974mi|£7.4k|Petrol|Auto|Black|York Autos|2026-09-06
+L00445|Volkswagen Tiguan|2021|34.7k|£12.8k|Hybrid|A|grey|York Autos|2026-11-17
+L00446|VW Golf|2014|97.1k|£4,177|Petrol|M|Black|Leeds Motors|2026-11-13
+L00447|VAUXHALL Corsa|2020|87,495 km|£7.3k|Diesel |manual|Black|Leeds Motors|24/10/2026
+L00448|Nissan - QASHQAI|2021||10386|Hybrid|A|GREY|Hull Vehicle Sales|2026-09-11
+L00449|VAUXHALL Mokka|2020|47631|£7,474|Diesel |M|GREY|Hull Vehicle Sales|08 Sep 2026
+L00450|VW Golf|2020|45.1k|£11.0k|Diesel|Auto|grey|Leeds Motors|10/09/2026
+L00451|VAUXHALL Mokka|2018|64,526mi|£5.7k|Diesel|Automatic|Silver|Sheffield Car Centre|2026-09-18
+L00452|B.M.W X1|2015||£6,516|petrol|Auto|GREY|Hull Vehicle Sales|23/11/2026
+L00453|B.M.W 3 Series|2013|108.4k|4185|Petrol|Manual|Silver|Sheffield Car Centre|10 Sep 2026
+L00454|V.W. Tiguan|2017|78.6k|6634|Hybrid|Manual|GREY|York Autos|28/10/2026
+L00455|Toyota Yaris|2012|109.9k|POA|Petrol|A|Black|Hull Vehicle Sales|2026-11-04
+L00456|VW Golf|2013|104.4k|POA|Hybrid|Manual|Grey|Leeds Motors|07/10/2026
+L00457|nissan - JUKE|2022|29710|GBP 10,235.62|PETROL|Manual|Blue|York Autos|24/09/2026
+L00458|ford Puma|2023|42,591 km|11299|Hybrid|Manual|Grey|York Autos|20/09/2026
+L00459|VAUXHALL Corsa|2016|77,549 miles|£3,458|Diesel|A|Blue|York Autos|08 Nov 2026
+L00460|BMW 1 Series|2023|45,013 km|19145|PETROL|Automatic|Blue|Sheffield Car Centre|22/09/2026
+L00461|VAUXHALL Corsa|2020|46.1k|GBP 6,807.04|Hybrid|manual|grey|Leeds Motors|29 Nov 2026
+L00462|Toyta - COROLLA|2023|34,762 km|£14.2k|PETROL|manual|White|Hull Vehicle Sales|11 Sep 2026
+L00463|volkswagen Tiguan|2013|108045|3135|Diesel |M|Silver|Sheffield Car Centre|19 Nov 2026
+L00464|V.W. Tiguan|2019|53.2k|7336|Hybrid|Auto|Silver|Hull Vehicle Sales|12/09/2026
+L00465|BMW X1|2015|85.3k|£5.9k|PETROL|Automatic|Grey|York Autos|2026-10-28
+L00466|TOYOTA - COROLLA|2015|90463|4226|Diesel|M|Blue|Leeds Motors|06/11/2026
+L00467|NISSAN Juke|2012|111,222 miles|£2.8k|Diesel |Auto|Blue|York Autos|02/11/2026
+L00468|BMW 3 Series|2024|20.1k|25309|petrol|M|Red|York Autos|2026-09-18
+L00469|V.W. Tiguan|2023|41,599 km|14958|Petrol|M|Blue|Sheffield Car Centre|2026-11-05
+L00470|Ford Kuga|2012|185,918 km|£2.3k|petrol|M|Blue|Sheffield Car Centre|06/09/2026
+L00471|Nissan Leaf|2018|97,867 km|£6.6k|Electric|M|Black|Leeds Motors|2026-11-27
+L00472|Toyota Yaris|2013|102,038mi|2667|petrol|manual|Blue|Sheffield Car Centre|13/09/2026
+L00473|VAUXHALL Astra|2022|37.8k|£9,524|Petrol|Manual|Blue|Sheffield Car Centre|01/09/2026
+L00474|nissan Leaf|2013||£2.5k|Electric|manual|Grey|Hull Vehicle Sales|05 Sep 2026
+L00475|Vauxhall Corsa|2012|111,045 miles|2097|Diesel |Auto|Red|Hull Vehicle Sales|2026-09-26
+L00476|Vauxhal - MOKKA|2013||2108|PETROL|manual|GREY|Hull Vehicle Sales|2026-11-29
+L00477|Toyota C-HR|2013|107.5k|3180|Diesel|Automatic|Silver|York Autos|06 Sep 2026
+L00478|Toyta C-HR|2014|91,342 miles|GBP 3,619.24|Diesel|Automatic|Red|York Autos|2026-10-30
+L00479|Vauxhal Mokka|2024|31,225 km|GBP 12,504.59|petrol|Auto|Black|Hull Vehicle Sales|06/10/2026
+L00480|Vauxhal Mokka|2012|113622|£1.9k|Diesel |Manual|Black|Hull Vehicle Sales|01 Nov 2026
+L00481|Nissan Qashqai|2019|60.6k|£7.4k|Diesel|Automatic|GREY|York Autos|22 Oct 2026
+L00482|Toyota Corolla|2013|102007|3550|Diesel|manual|Grey|Sheffield Car Centre|05/09/2026
+L00483|volkswagen Golf|2017|69995|£5,577|petrol|Manual|Blue|Leeds Motors|30/10/2026
+L00484|Bmw X1|2015|87,217 miles|GBP 6,193.26|Hybrid|Automatic|grey|Hull Vehicle Sales|02/10/2026
+L00485|FORD Focus|2019||£6,707|Diesel|manual|Red|Hull Vehicle Sales|2026-10-02
+L00486|nissan Leaf|2013|102,295mi|£3.2k|Electric|Automatic|grey|Leeds Motors|2026-10-26
+L00487|Volkswagen - POLO|2023|34,200 km|£17,083|petrol|Automatic|Blue|Sheffield Car Centre|24 Oct 2026
+L00488|ford Focus|2018|57,167 miles|GBP 5,997.03|Diesel |manual|Silver|Sheffield Car Centre|2026-11-18
+L00489|Volkswagen Golf|2015|136,317 km|4547|petrol|Automatic|Silver|York Autos|03 Sep 2026
+L00490|Toyota Corolla|2012|110.6k|£2.9k|petrol|Automatic|White|Leeds Motors|2026-09-06
+L00491|Nissan Leaf|unknown|27,011mi|GBP 12,125.52|Electric|Automatic|Silver|Sheffield Car Centre|2026-10-17
+L00492|Toyta Yaris|2021|39.3k|GBP 9,999.23|petrol|Manual|grey|York Autos|18 Oct 2026
+L00493|Toyta Yaris|2017|113,286 km|£6.0k|Petrol|A|GREY|York Autos|03 Sep 2026
+L00494|Ford Focus|2014|150,969 km|3056|PETROL|M|White|York Autos|16/10/2026
+L00494|Ford Focus|2014|150,969 km|3056|PETROL|M|White|York Autos|16/10/2026
+L00495|Ford - FIESTA|2019|90,583 km|6419|Diesel |Manual|White|Hull Vehicle Sales|2026-10-04
+L00496|Vauxhal - CORSA|2020|45,953mi|£6,890|petrol|manual|Blue|York Autos|01 Nov 2026
+L00497|VW Golf|2024|14748|GBP 17,727.65|Diesel |Auto|Black|Hull Vehicle Sales|24/10/2026
+L00498|NISSAN Qashqai|2024|22,686mi|£16.7k|Diesel |manual|White|York Autos|2026-09-04
+L00499|ford Fiesta|2017||GBP 5,603.35|petrol|Automatic|Grey|Sheffield Car Centre|04/10/2026
+L00500|Toyota Yaris|2018|104,480 km|6859|Petrol|A|White|Sheffield Car Centre|20 Sep 2026
+L00501|VAUXHALL - MOKKA|2024|16,960mi|£11.6k|Hybrid|Auto|Grey|Leeds Motors|28 Oct 2026
+L00502|nissan - LEAF|2023|23.3k|GBP 14,127.09|Electric|A|Silver|Leeds Motors|2026-10-17
+L00503|Nissan Leaf|2024|15,052 miles|£14.9k|Electric|Automatic|Grey|Hull Vehicle Sales|22/11/2026
+L00504|VW - GOLF|2020|49,266mi|£10,819|Diesel|A|White|Sheffield Car Centre|04/11/2026
+L00505|Vauxhal Mokka|2016|77.1k|GBP 4,203.98|petrol|Automatic|White|Hull Vehicle Sales|23 Sep 2026
+L00506|BMW - X1|2017|75,377mi|£7.7k|Diesel |Auto|Silver|Hull Vehicle Sales|26/09/2026
+L00506|BMW - X1|2017|75,377mi|£7.7k|Diesel |Auto|Silver|Hull Vehicle Sales|26/09/2026
+L00507|Toyta C-HR|2019|89,305 km|GBP 8,702.83|PETROL|manual|Black|Sheffield Car Centre|04 Nov 2026
+L00508|NISSAN - JUKE|2021|30,719 miles|GBP 11,214.48|Petrol|A|grey|York Autos|12 Nov 2026
+L00509|VAUXHALL Astra|2023|23.4k|GBP 11,979.75|Petrol|Automatic|Blue|Leeds Motors|2026-11-03
+L00510|Nissan Leaf|unknown|69,934 miles|£4,712|Electric|M|Silver|York Autos|08 Sep 2026
+L00511|NISSAN Qashqai|2021|37547|10222|Hybrid|Automatic|Grey|Leeds Motors|16 Oct 2026
+L00512|nissan Qashqai|unknown|72668|POA|PETROL|Auto|Silver|Sheffield Car Centre|03 Oct 2026
+L00513|Vauxhall Mokka|2024|16,828 miles|GBP 13,005.71|Petrol|A|Silver|York Autos|2026-11-08
+L00514|Bmw X1|2023|21964|17204|Hybrid|manual|Blue|Sheffield Car Centre|2026-11-24
+L00515|ford - FIESTA|2018|104,099 km|£5,844|Diesel|Auto|Grey|Hull Vehicle Sales|04 Nov 2026
+L00516|VW Tiguan|2020|49,803 miles|£8.7k|Hybrid|manual|GREY|Leeds Motors|01 Oct 2026
+L00517|NISSAN Qashqai|2017|66,955 miles|£5,509|petrol|manual|GREY|Sheffield Car Centre|23/09/2026
+L00518|Vauxhall Mokka|2016|80.8k|£4.2k|Diesel|manual|Grey|Leeds Motors|26/11/2026
+L00519|Bmw 1 Series|2018||£8.3k|Diesel|manual|Silver|Leeds Motors|25/09/2026
+L00520|Toyta C-HR|2024|12,179mi|£18.0k|Petrol|manual|White|Leeds Motors|2026-10-06
+L00521|Ford  Kuga|2021|39,494 miles|£9.4k|Hybrid|A|Grey|York Autos|16/10/2026
+L00522|VAUXHALL Astra|2022|26653|GBP 10,388.29|petrol|A|Blue|Leeds Motors|2026-09-19
+L00523|Nissan Leaf|2013|101,402mi|GBP 2,596.55|Electric|M|Red|Hull Vehicle Sales|15 Sep 2026
+L00524|VW Polo|2016|125,921 km|£5,062|PETROL|manual|Silver|York Autos|27/09/2026
+L00525|Toyota Corolla|2013|101,100mi|£2.7k|Hybrid|manual|Grey|Hull Vehicle Sales|29/10/2026
+L00526|Vauxhall Astra|2016|129,831 km|£4,286|petrol|M|White|Sheffield Car Centre|2026-11-13
+L00527|BMW X1|2014|98179|5510|petrol|Manual|GREY|York Autos|24 Nov 2026
+L00528|Vauxhall Astra|2015|91,007mi|GBP 3,702.16|Diesel|manual|GREY|Leeds Motors|24 Oct 2026
+L00529|BMW 1 Series|2017|69,904mi|GBP 8,371.24|Diesel|M|Red|Hull Vehicle Sales|21 Nov 2026
+L00530|FORD Kuga|2016|78,896 miles|£3.8k|Diesel |manual|Black|Leeds Motors|2026-11-07
+L00531|B.M.W - X1|2012|112620|£4.1k|Hybrid|Manual|GREY|Hull Vehicle Sales|04 Sep 2026
+L00532|B.M.W 3 Series|2014|95,893 miles|GBP 4,780.77|petrol|Auto|Silver|Hull Vehicle Sales|2026-09-23
+L00533|VW - TIGUAN|2015|90,389 miles|3919|Hybrid|A|White|Hull Vehicle Sales|19/10/2026
+L00534|TOYOTA Corolla|2021|42.5k|£10,347|PETROL|M|White|Leeds Motors|03 Oct 2026
+L00535|Toyta Yaris|2016|119,714 km|£4,476|petrol|Manual|Red|Leeds Motors|2026-11-19
+L00536|Bmw - 3 SERIES|2015|82,116 miles|£6,312|petrol|Automatic|Grey|Leeds Motors|2026-11-14
+L00537|B.M.W 3 Series|2021|65,069 km|15046|Hybrid|manual|Blue|York Autos|2026-10-03
+L00538|TOYOTA Corolla|2019|55121|£8,538|Diesel|A|Grey|Leeds Motors|14 Oct 2026
+L00539|V.W. - POLO|2023|23.1k|£16,332|Hybrid|Automatic|grey|Hull Vehicle Sales|2026-09-17
+L00540|Vauxhal - CORSA|2012|109.3k|£1.8k|PETROL|A|Grey|Sheffield Car Centre|08 Oct 2026
+L00541|B.M.W X1|2013|105.2k|£3,929|PETROL|Auto|grey|Hull Vehicle Sales|27 Nov 2026
+L00542|Toyota Corolla|2016|76.3k|5375|petrol|M|Blue|Leeds Motors|2026-11-05
+L00543|NISSAN Qashqai|2018|64990|GBP 6,825.02|Petrol|manual|Red|Sheffield Car Centre|23/11/2026
+L00544|TOYOTA - COROLLA|2019|92,885 km|8648|PETROL|Automatic|White|Leeds Motors|23/10/2026
+L00545|Toyta Yaris|2018|62396|GBP 6,050.26|Hybrid|Auto|Silver|Leeds Motors|2026-09-03
+L00546|nissan Qashqai|unknown|99,811 miles|3013|Hybrid|Manual|grey|Leeds Motors|29/09/2026
+L00546|nissan Qashqai|unknown|99,811 miles|3013|Hybrid|Manual|grey|Leeds Motors|29/09/2026
+L00547|volkswagen Tiguan|2017|75492|£5.3k|Diesel|Auto|Grey|Sheffield Car Centre|29/10/2026
+L00548|B.M.W 1 Series|2015|147,574 km|GBP 4,867.30|Hybrid|manual|Silver|York Autos|2026-09-17
+L00549|Toyota Corolla|2017|65140|GBP 5,131.23|PETROL|Auto|Silver|Leeds Motors|30 Oct 2026
+L00550|TOYOTA C-HR|2014|94.6k|GBP 4,075.51|PETROL|Auto|Silver|York Autos|14/09/2026
+L00551|volkswagen Golf|2020|73,338 km|GBP 10,217.08|PETROL|A|Red|Hull Vehicle Sales|21/10/2026
+L00552|TOYOTA Yaris|2012|176,684 km|2521|Hybrid|Manual|White|Sheffield Car Centre|14/09/2026
+L00553|FORD Kuga|2015|91031|3594|PETROL|Automatic|Grey|Sheffield Car Centre|18/11/2026
+L00554|TOYOTA Yaris|2023|24,077mi|£14.4k|Petrol|Automatic|Black|Hull Vehicle Sales|2026-10-03
+L00555|Ford  Focus|2020|79,476 km|£7,044|Diesel|manual|Silver|Sheffield Car Centre|13 Sep 2026
+L00556|Nissan Leaf|2016|79,250mi|GBP 4,996.77|Electric|M|Silver|Leeds Motors|2026-11-14
+L00557|Vauxhal - CORSA|2013|108.7k|£2.5k|Diesel |Manual|Silver|Leeds Motors|11/11/2026
+L00558|BMW 3 Series|2015|87.3k|6489|Petrol|manual|Silver|Hull Vehicle Sales|08 Oct 2026
+L00559|TOYOTA Yaris|2021|37,565mi|£10.4k|Petrol|M|Silver|York Autos|25 Sep 2026
+L00560|V.W. - TIGUAN|2013|158,840 km|3016|Diesel |M|White|Sheffield Car Centre|16 Sep 2026
+L00561|VAUXHALL - CORSA|2023|44,953 km|GBP 10,351.78|Hybrid|Automatic|Silver|York Autos|03 Nov 2026
+L00562|B.M.W - X1|2020|51.6k|£12.1k|petrol|A|Silver|Sheffield Car Centre|2026-10-10
+L00563|B.M.W - X1|2014|95,148mi|£5,484|Hybrid|Automatic|White|York Autos|20/11/2026
+L00564|VAUXHALL Astra|2019|49.3k|GBP 6,208.21|Hybrid|M|Blue|York Autos|19/10/2026
+L00565|Vauxhall - ASTRA|2019||GBP 5,453.66|PETROL|A|Grey|Leeds Motors|21 Sep 2026
+L00566|ford Puma|2019|48774|GBP 7,282.99|Petrol|M|grey|Sheffield Car Centre|2026-11-12
+L00567|Toyota Corolla|2017|72708|£6,075|Diesel |A|Grey|York Autos|2026-11-17
+L00568|Volkswagen Polo|2023|24100|£17,013|Hybrid|Auto|Blue|York Autos|2026-10-07
+L00569|Volkswagen - POLO|2015|139,870 km|£4,441|PETROL|Manual|Blue|York Autos|25/09/2026
+L00569|Volkswagen - POLO|2015|139,870 km|£4,441|PETROL|Manual|Blue|York Autos|25/09/2026
+L00570|Vauxhall Corsa|2012|112,112 miles|GBP 1,845.61|Hybrid|Automatic|White|Hull Vehicle Sales|07 Sep 2026
+L00571|Vauxhall Astra|2014|96,479mi|£2,631|Hybrid|manual|GREY|Leeds Motors|2026-11-06
+L00572|BMW X1|2012|115.6k|GBP 4,064.56|PETROL|Auto|Black|Leeds Motors|13/10/2026
+L00573|Ford  Fiesta|2015|89.8k|£3,615|Hybrid|M|Grey|York Autos|23/10/2026
+L00574|VAUXHALL Astra|2021|57,465 km|£8.3k|Diesel|M|Red|Hull Vehicle Sales|2026-09-26
+L00575|TOYOTA C-HR|2015|83,251mi|3785|Diesel |Auto|grey|Hull Vehicle Sales|19/11/2026
+L00576|Vauxhal Astra|2017|67511|£4.2k|Hybrid|Manual|Silver|Leeds Motors|24 Sep 2026
+L00577|Vauxhall - CORSA|2015|83116|£3,276|Hybrid|M|GREY|York Autos|2026-09-25
+L00578|VAUXHALL - MOKKA|2024|14,666mi|GBP 11,178.49|Diesel|M|White|Leeds Motors|2026-11-07
+L00579|NISSAN Leaf|2024|12,196 miles|£15.1k|Electric|A|Silver|Sheffield Car Centre|28 Nov 2026
+L00580|TOYOTA Yaris|2012|113828|£2.4k|Diesel |Manual|grey|York Autos|26 Nov 2026
+L00581|Ford Focus|2017|70,877 miles|£5.5k|Diesel |manual|Blue|Leeds Motors|18 Oct 2026
+L00582|VW Polo|2024|19,201 miles|POA|Hybrid|Manual|grey|Hull Vehicle Sales|09/10/2026
+L00583|nissan Juke|2017|66,456 miles|5087|Petrol|M|GREY|Sheffield Car Centre|04 Nov 2026
+L00584|Vauxhal Astra|2014|162,986 km|£3,070|Hybrid|M|Grey|Leeds Motors|29 Nov 2026
+L00585|B.M.W 1 Series|2014|94.0k|5568|Diesel |Auto|White|Sheffield Car Centre|2026-11-04
+L00586|VW Tiguan|2014|94,797mi|GBP 3,695.03|Diesel |Automatic|Grey|Hull Vehicle Sales|2026-10-15
+L00587|Bmw X1|2019|56.1k|£8,899|petrol|Manual|White|Sheffield Car Centre|2026-10-25
+L00588|TOYOTA C-HR|2018|70045|GBP 6,935.55|Petrol|A|Silver|Leeds Motors|01/10/2026
+L00589|Toyta Yaris|2012|118,237 miles|£2,550|petrol|Automatic|Silver|Leeds Motors|2026-11-06
+L00590|Vauxhall Astra|2020|46,941mi|£6.4k|Diesel|manual|Red|York Autos|2026-11-08
+L00591|Ford Kuga|2022||£11.1k|Hybrid|M|Grey|York Autos|2026-10-07
+L00592|Vauxhal Corsa|2022|49,204 km|£8.4k|petrol|Auto|Black|Leeds Motors|04 Sep 2026
+L00593|TOYOTA Yaris|2024|15696|£18,125|Diesel |Auto|Black|Sheffield Car Centre|15/10/2026
+L00594|Vauxhal Astra|2024|16473|11181|Petrol|manual|GREY|Hull Vehicle Sales|02/10/2026
+L00595|V.W. Tiguan|2023|34,921 km|15204|Diesel|Manual|Red|Leeds Motors|08/11/2026
+L00596|Toyta C-HR|2017|120,922 km|5489|Diesel|Auto|Red|Sheffield Car Centre|27 Nov 2026
+L00597|ford Focus|2023|38,488 km|£13,505|petrol|M|grey|Hull Vehicle Sales|04 Nov 2026
+L00598|V.W. Tiguan|2015||5113|Hybrid|M|grey|Leeds Motors|27 Nov 2026
+L00599|Nissan Leaf|2022|52,171 km|£12,610|Electric|M|Silver|Hull Vehicle Sales|2026-09-13
+L00600|VW Polo|2013|100,370 miles|£3,689|Hybrid|M|GREY|York Autos|21/09/2026
+L00601|FORD - KUGA|2021|44,918mi|GBP 9,497.56|Diesel|Automatic|GREY|Leeds Motors|2026-11-10
+L00602|TOYOTA Yaris|2018|105,645 km|6824|Petrol|manual|Black|Leeds Motors|16/11/2026
+L00603|B.M.W - X1|2019|53601|GBP 9,750.09|Hybrid|manual|Red|Sheffield Car Centre|2026-11-16
+L00604|Toyota Corolla|2019|97,968 km|6973|Hybrid|Automatic|Red|York Autos|20/09/2026
+L00605|Bmw X1|2023|20,135mi|£17.5k|Petrol|manual|White|Leeds Motors|2026-09-25
+L00606|Ford  - PUMA|2019|55,809 miles|£5.7k|Diesel|manual|Red|Leeds Motors|04/10/2026
+L00607|Vauxhal Astra|2019|94,187 km|6767|Hybrid|Automatic|Red|Hull Vehicle Sales|18/09/2026
+L00608|ford Puma|2019|55.8k|6442|PETROL|A|GREY|Hull Vehicle Sales|2026-09-04
+L00609|V.W. Golf|2024|13,316 miles|£20,165|Petrol|Auto|Grey|Hull Vehicle Sales|18/09/2026
+L00610|Ford - FIESTA|2012||2039|Diesel |Automatic|White|Leeds Motors|26/09/2026
+L00611|Vauxhal - CORSA|2021|36711|GBP 8,642.28|Petrol|Automatic|Grey|Leeds Motors|20/10/2026
+L00612|NISSAN - QASHQAI|2012|111,737 miles|GBP 2,575.26|Diesel|Auto|Grey|Sheffield Car Centre|03/11/2026
+L00613|Volkswagen Golf|2015|89638|GBP 5,251.10|Hybrid|Manual|grey|Sheffield Car Centre|24 Oct 2026
+L00614|FORD Kuga|2015|82.6k|4024|Diesel |Auto|Silver|Leeds Motors|20/09/2026
+L00615|Vauxhall Corsa|2018|62,656mi|GBP 4,605.41|Diesel|A|Black|Sheffield Car Centre|2026-11-18
+L00616|NISSAN Qashqai|2020|46770|GBP 8,071.87|Hybrid|manual|GREY|York Autos|2026-09-29
+L00617|TOYOTA - COROLLA|2017|72961|GBP 5,338.03|Diesel|manual|White|Sheffield Car Centre|2026-09-04
+L00618|NISSAN Juke|2018||GBP 6,473.33|Diesel |Auto|Black|Sheffield Car Centre|2026-10-31
+L00619|TOYOTA C-HR|2022|32699|£12.3k|Petrol|Manual|White|Leeds Motors|04 Oct 2026
+L00619|TOYOTA C-HR|2022|32699|£12.3k|Petrol|Manual|White|Leeds Motors|04 Oct 2026
+L00620|VAUXHALL Mokka|2023|28007|GBP 11,626.40|Hybrid|Auto|White|York Autos|05/11/2026
+L00620|VAUXHALL Mokka|2023|28007|GBP 11,626.40|Hybrid|Auto|White|York Autos|05/11/2026
+L00621|NISSAN - LEAF|2021|37,684 miles|£11,098|Electric|M|Blue|York Autos|2026-10-04
+L00622|Ford Fiesta|2020|44,429mi|8234|Hybrid|manual|Blue|York Autos|2026-09-21
+L00623|TOYOTA C-HR|2021|40,254mi|£10,099|Hybrid|manual|GREY|Leeds Motors|2026-10-17
+L00624|B.M.W 3 Series|2015|90,760 miles|£5,072|Hybrid|M|GREY|Leeds Motors|18/09/2026
+L00625|Bmw X1|2019|90,549 km|£9,790|Hybrid|A|Silver|Sheffield Car Centre|2026-11-15
+L00626|VAUXHALL - MOKKA|2024|15.4k|GBP 12,612.45|Diesel |Manual|Blue|Leeds Motors|05 Oct 2026
+L00627|Toyta Corolla|2024||£14.9k|Diesel|Automatic|Blue|Leeds Motors|2026-11-25
+L00628|B.M.W - 3 SERIES|2017|70,927 miles|£8,241|Petrol|A|Black|York Autos|2026-11-08
+L00629|NISSAN Leaf|2017|72.1k|£5,211|Electric|Auto|White|Sheffield Car Centre|2026-11-28
+L00630|VAUXHALL Corsa|2024|18,357 miles|£12.4k|Diesel |manual|grey|Hull Vehicle Sales|2026-09-18
+L00631|volkswagen Golf|2013|102,488mi|£3,572|Hybrid|Automatic|Black|Sheffield Car Centre|2026-09-05
+L00632|Ford - KUGA|2022|30,755mi|GBP 10,952.29|Diesel|manual|grey|Sheffield Car Centre|10/10/2026
+L00633|volkswagen Tiguan|2017|73,761 miles|GBP 6,093.63|petrol|A|Silver|Leeds Motors|2026-10-13
+L00634|Bmw 3 Series|2012|114,699 miles|£3.5k|Petrol|Automatic|GREY|York Autos|22/10/2026
+L00635|nissan Juke|2017|69,383mi|£4,852|Diesel|manual|Blue|Sheffield Car Centre|07 Nov 2026
+L00636|volkswagen Tiguan|2022|34,747 miles|£12,364|Hybrid|M|White|Sheffield Car Centre|2026-09-11
+L00637|TOYOTA Corolla|2016|80,065 miles|£5.1k|Diesel|Automatic|Silver|Leeds Motors|29/10/2026
+L00638|FORD Puma|2020|49.3k|7425|Diesel|A|GREY|York Autos|08 Oct 2026
+L00639|ford Focus|2019|87,935 km|GBP 6,532.25|PETROL|A|Silver|Hull Vehicle Sales|19 Nov 2026
+L00640|VAUXHALL Astra|2014|92.1k|GBP 2,407.64|Diesel |A|White|Leeds Motors|09/11/2026
+L00641|B.M.W X1|2021|65,096 km|£15.3k|Diesel|Manual|Red|York Autos|17 Sep 2026
+L00642|Toyta C-HR|2022|33.0k|£12,048|Diesel |Automatic|Red|York Autos|2026-10-30
+L00643|Toyota Corolla|2016|127,432 km|GBP 4,694.61|petrol|Manual|Silver|Leeds Motors|2026-10-30
+L00644|BMW 3 Series|2017|71.4k|£8,121|petrol|Manual|Black|York Autos|10/11/2026
+L00645|Volkswagen Tiguan|2023|24,536mi|16389|PETROL|A|Black|Sheffield Car Centre|04/10/2026
+L00646|B.M.W 1 Series|2024|16,961mi|£19.9k|PETROL|Auto|White|York Autos|03/09/2026
+L00647|V.W. Tiguan|2021|43,104 miles|10375|Diesel |manual|Blue|Sheffield Car Centre|2026-09-20
+L00648|Toyota C-HR|2014|98.2k|POA|Diesel|M|GREY|Hull Vehicle Sales|20/10/2026
+L00649|VAUXHALL Mokka|2020|50998|£5,909|petrol|Automatic|GREY|Hull Vehicle Sales|09 Oct 2026
+L00650|Ford  Puma|2022|33820|£10,848|PETROL|Auto|GREY|York Autos|2026-09-18
+L00651|Ford  Puma|2021|37350|GBP 7,795.11|Petrol|M|Black|Hull Vehicle Sales|29 Sep 2026
+L00652|FORD - FOCUS|2021|42,577mi|9120|Diesel |Automatic|grey|York Autos|2026-10-11
+L00653|Ford  - PUMA|2024|21,778mi|£15.9k|Diesel|Manual|Blue|Hull Vehicle Sales|10/10/2026
+L00654|FORD Focus|2024|13,808mi|£16.1k|Hybrid|Auto|Black|Sheffield Car Centre|21 Oct 2026
+L00655|Ford Fiesta|2022|31,948 miles|GBP 10,894.62|Diesel|manual|Red|Sheffield Car Centre|26 Nov 2026
+L00656|Ford Fiesta|unknown|46.7k|GBP 5,949.82|petrol|Manual|GREY|Sheffield Car Centre|2026-10-25
+L00657|ford Puma|2019|55.6k|£6,074|petrol|A|Black|Hull Vehicle Sales|12/10/2026
+L00658|VAUXHALL - CORSA|2014|90.8k|GBP 3,150.68|Hybrid|A|grey|Hull Vehicle Sales|10 Sep 2026
+L00659|NISSAN Juke|2013|105,278mi|3213|Hybrid|manual|GREY|Sheffield Car Centre|01 Nov 2026
+L00660|volkswagen Polo|2019|55,611 miles|£7.3k|petrol|M|Blue|York Autos|24 Oct 2026
+L00661|FORD Kuga|2014|151,992 km|£3.3k|Diesel |Automatic|Red|Leeds Motors|2026-10-02
+L00662|Toyta Yaris|2024|18.4k|£15.0k|PETROL|Manual|White|Leeds Motors|12/10/2026
+L00663|B.M.W X1|2015|152,613 km|GBP 5,695.94|Petrol|Automatic|Silver|Hull Vehicle Sales|19 Oct 2026
+L00664|Nissan Juke|2020|50,771mi|£8,820|Petrol|manual|Blue|Hull Vehicle Sales|20/11/2026
+L00665|FORD Fiesta|2023|22,700mi|£13.3k|Petrol|Auto|GREY|Hull Vehicle Sales|13 Nov 2026
+L00666|B.M.W 1 Series|2012|108.7k|GBP 3,865.00|petrol|Automatic|White|Hull Vehicle Sales|2026-11-27
+L00667|VW - TIGUAN|2017|65,382 miles|£6,326|Hybrid|A|Red|Sheffield Car Centre|02/10/2026
+L00668|VAUXHALL Mokka|2014|93,825 miles|£2,924|Diesel |Auto|Silver|Hull Vehicle Sales|30/09/2026
+L00669|BMW 3 Series|2021|37619|14897|PETROL|Automatic|Blue|York Autos|2026-09-13
+L00670|Toyota - YARIS|2019|87,394 km|GBP 8,113.99|Diesel |M|White|Hull Vehicle Sales|06 Oct 2026
+L00671|B.M.W - X1|2020|43,650 miles|£12,319|Petrol|Manual|White|York Autos|26/11/2026
+L00672|volkswagen - TIGUAN|2019|54,032mi|£8.1k|Hybrid|M|Silver|Hull Vehicle Sales|2026-10-04
+L00673|NISSAN Juke|2012|106,608mi|2397|Diesel |A|Silver|York Autos|18/10/2026
+L00674|VAUXHALL - MOKKA|2018||5679|petrol|Automatic|White|Hull Vehicle Sales|10/09/2026
+L00674|VAUXHALL - MOKKA|2018||5679|petrol|Automatic|White|Hull Vehicle Sales|10/09/2026
+L00675|nissan - QASHQAI|2016|128,317 km|4098|Diesel |M|White|Sheffield Car Centre|2026-10-15
+L00676|volkswagen Polo|2017|74,041 miles|£5,395|Hybrid|M|Silver|York Autos|2026-10-17
+L00677|Toyta Corolla|2018|64,691 miles|5945|Hybrid|A|Silver|York Autos|2026-10-11
+L00678|Bmw - 3 SERIES|2014|94,414 miles|GBP 5,116.12|Hybrid|Auto|Blue|York Autos|2026-09-15
+L00679|Nissan Leaf|2022|32.9k|£12.4k|Electric|M|Black|Sheffield Car Centre|2026-09-17
+L00680|TOYOTA Yaris|2023|21783|£14,525|Petrol|manual|grey|Leeds Motors|11/09/2026
+L00681|TOYOTA Yaris|2012|115.6k|£2.8k|Hybrid|Manual|grey|York Autos|06/11/2026
+L00682|Ford  Focus|2019|54,109 miles|£6,184|Petrol|Auto|GREY|Leeds Motors|27/11/2026
+L00683|NISSAN Juke|2018|70,318 miles|£5.4k|petrol|Manual|Silver|Leeds Motors|2026-10-21
+L00684|VAUXHALL Corsa|2016|80957|3889|Petrol|manual|White|York Autos|2026-11-29
+L00685|Vauxhall Corsa|2014|97859|£2,984|Hybrid|manual|grey|Leeds Motors|2026-11-18
+L00686|Ford Focus|2020|45502|£7,759|Diesel |manual|Blue|Leeds Motors|2026-10-21
+L00687|ford - KUGA|2013|166,277 km|£2.5k|Petrol|Auto|Red|Hull Vehicle Sales|2026-10-20
+L00688|Toyota C-HR|2013|165,406 km|£2,837|PETROL|Automatic|Grey|Hull Vehicle Sales|09/11/2026
+L00689|ford Focus|2019|52899|GBP 5,918.10|Hybrid|Auto|GREY|York Autos|24 Oct 2026
+L00690|Volkswagen Golf|2024|18719|15273|Petrol|Manual|Silver|Leeds Motors|2026-10-30
+L00691|Volkswagen - GOLF|2015|84.5k|GBP 4,787.59|Diesel |Manual|Blue|Hull Vehicle Sales|01 Nov 2026
+L00692|B.M.W X1|2012|112891|3989|Hybrid|Automatic|Silver|Sheffield Car Centre|2026-10-04
+L00693|volkswagen Golf|2018|65,778mi|£6.4k|Hybrid|M|GREY|Leeds Motors|17 Sep 2026
+L00694|Volkswagen Golf|2015|90660|£3,911|Hybrid|Auto|White|Hull Vehicle Sales|18/11/2026
+L00695|V.W. Tiguan|2017|76,619 miles|GBP 6,902.52|Petrol|M|Blue|Sheffield Car Centre|12/11/2026
+L00696|Vauxhal Astra|2014|157,344 km|£3,039|petrol|Auto|Grey|Sheffield Car Centre|2026-10-07
+L00697|Volkswagen Polo|2012|110,911 miles|£2.5k|petrol|Manual|White|Sheffield Car Centre|29 Nov 2026
+L00698|FORD Kuga|2019|58745|£7.1k|Diesel|manual|GREY|Sheffield Car Centre|2026-11-27
+L00699|NISSAN Qashqai|2012|108,799 miles|2834|Diesel|Manual|Grey|York Autos|17/09/2026
+L00700|volkswagen Polo|2014|155,241 km|£3,559|Hybrid|Auto|grey|Leeds Motors|24 Oct 2026
+L00701|Toyota Corolla|2021|42,412 miles|10665|Hybrid|Automatic|Red|Hull Vehicle Sales|2026-11-19
+L00701|Toyota Corolla|2021|42,412 miles|10665|Hybrid|Automatic|Red|Hull Vehicle Sales|2026-11-19
+L00702|Bmw - X1|2014|97.4k|GBP 4,842.91|Hybrid|M|White|Leeds Motors|28/09/2026
+L00703|BMW - X1|2013|106,381mi|£4,409|PETROL|manual|Red|York Autos|31 Oct 2026
+L00704|ford Kuga|2019|59,389 miles|£6,265|Diesel|manual|Grey|Sheffield Car Centre|2026-09-15
+L00705|FORD Kuga|2016|80,958 miles|4475|Petrol|Manual|GREY|Sheffield Car Centre|2026-11-20
+L00706|Ford  Fiesta|unknown|93122|3367|Diesel|A|Grey|York Autos|04 Oct 2026
+L00707|TOYOTA C-HR|2019|55.2k|£7.7k|Diesel|A|White|Leeds Motors|2026-11-02
+L00708|Volkswagen Polo|2019|90,707 km|8887|Petrol|Manual|Silver|Hull Vehicle Sales|22 Oct 2026
+L00709|VAUXHALL Astra|2018|60.5k|5598|Hybrid|manual|Blue|Hull Vehicle Sales|2026-10-02
+L00710|Volkswagen Polo|2023|37,723 km|GBP 15,900.18|PETROL|A|White|Leeds Motors|18/11/2026
+L00711|VAUXHALL Corsa|unknown|22.7k|£9,415|Hybrid|Manual|Blue|Leeds Motors|22/10/2026
+L00712|volkswagen - POLO|2019|53,639 miles|£9.6k|PETROL|M|White|York Autos|04 Nov 2026
+L00713|TOYOTA Yaris|2013|100,143mi|2765|Hybrid|Manual|Blue|Hull Vehicle Sales|2026-11-04
+L00714|Toyota Yaris|2017|74,545 miles|£6.1k|Hybrid|Auto|GREY|Sheffield Car Centre|01/09/2026
+L00715|Toyta - YARIS|2015|85.3k|3674|Diesel|manual|Grey|York Autos|24/11/2026
+L00716|NISSAN - JUKE|2017|70490|£4,657|PETROL|Automatic|White|Hull Vehicle Sales|20/10/2026
+L00717|Nissan Qashqai|2017|115,231 km|£5,679|PETROL|M|Silver|Sheffield Car Centre|2026-10-30
+L00718|volkswagen Tiguan|2023|21.9k|£15.3k|Diesel|Automatic|grey|York Autos|2026-10-12
+L00719|Nissan Juke|2021|40.4k|£10.4k|Diesel |M|Blue|Leeds Motors|06/10/2026
+L00720|ford - FOCUS|2019|52,968mi|7427|Hybrid|Auto|Blue|Leeds Motors|13/09/2026
+L00721|BMW X1|2024|21,605 km|21909|petrol|A|grey|York Autos|13 Oct 2026
+L00722|NISSAN - LEAF|2016|125,580 km|POA|Electric|Automatic|Red|York Autos|08/09/2026
+L00723|VAUXHALL Corsa|2014|98,106mi|£2,781|PETROL|Manual|Silver|Leeds Motors|28/10/2026
+L00724|V.W. Golf|2017|76,370 miles|£6.3k|Petrol|Manual|Black|York Autos|06 Oct 2026
+L00725|nissan Leaf|2013|103114|£2.5k|Electric|Auto|White|Sheffield Car Centre|26 Sep 2026
+L00726|Volkswagen Polo|2016|135,246 km|GBP 5,239.72|Diesel|Automatic|Blue|Sheffield Car Centre|2026-09-16
+L00727|Vauxhall Astra|2024|21453|£11.9k|Hybrid|A|Grey|Leeds Motors|2026-11-17
+L00728|Toyta Yaris|2023|26,161mi|12348|PETROL|Automatic|Blue|York Autos|02/09/2026
+L00729|Vauxhall Mokka|2016|77519|GBP 3,384.68|petrol|M|Black|Sheffield Car Centre|17/10/2026
+L00730|B.M.W 3 Series|2017|71497|8255|Diesel |manual|Blue|York Autos|11 Sep 2026
+L00731|Bmw 1 Series|2020|45,737mi|£10,696|Petrol|manual|Silver|Sheffield Car Centre|2026-09-13
+L00732|volkswagen - GOLF|2013|106.3k|£3,027|Petrol|M|GREY|York Autos|13/09/2026
+L00733|Ford  Focus|2021|37,988 miles|GBP 7,729.13|Hybrid|Manual|GREY|York Autos|04/09/2026
+L00734|FORD Focus|2015|84733|GBP 3,094.35|Hybrid|M|White|York Autos|2026-11-08
+L00735|B.M.W - X1|2018|92,179 km|7716|Hybrid|Auto|grey|York Autos|04 Oct 2026
+L00736|VW Polo|2013|106474|£3.7k|PETROL|A|Grey|Hull Vehicle Sales|2026-09-21
+L00737|Vauxhall Astra|2021|40.8k|£8,237|PETROL|Auto|Silver|York Autos|2026-09-28
+L00738|BMW 1 Series|2012|116,831mi|GBP 3,738.59|PETROL|A|GREY|Hull Vehicle Sales|26 Oct 2026
+L00739|Bmw 3 Series|2023|29732|£19.3k|Diesel|Auto|Blue|York Autos|2026-11-23
+L00740|VW - TIGUAN|2018|108,829 km|7395|Diesel |Automatic|White|York Autos|2026-09-01
+L00741|VW Polo|2012|113,632 miles|2844|petrol|M|Grey|Sheffield Car Centre|2026-10-26
+L00742|Vauxhal Corsa|unknown|39,028mi|£7,848|Hybrid|Automatic|Black|York Autos|2026-10-28
+L00743|Toyota Corolla|2021|42,545mi|GBP 10,703.05|petrol|Auto|Blue|York Autos|2026-11-20
+L00744|volkswagen Golf|2021|36.4k|£12,692|PETROL|manual|Black|Leeds Motors|2026-09-17
+L00745|Toyta Yaris|2020|46,721 miles|£9,614|Hybrid|Manual|GREY|Leeds Motors|2026-09-08
+L00746|VAUXHALL Mokka|2014|97.4k|GBP 2,811.63|Hybrid|manual|Red|York Autos|06 Oct 2026
+L00747|Vauxhall - MOKKA|2024|11,324 miles|£14,169|PETROL|manual|Red|Sheffield Car Centre|18/09/2026
+L00748|Toyota Yaris|2013|102002|£2.9k|Hybrid|Automatic|Black|Sheffield Car Centre|2026-09-18
+L00749|B.M.W 1 Series|2018|59464|£10.0k|Petrol|Manual|GREY|York Autos|2026-09-05
+L00749|B.M.W 1 Series|2018|59464|£10.0k|Petrol|Manual|GREY|York Autos|2026-09-05
+L00750|B.M.W 3 Series|2012|179,022 km|3493|petrol|Automatic|Silver|Hull Vehicle Sales|19 Nov 2026
+L00751|Bmw - 1 SERIES|2017|72.2k|GBP 8,416.38|Hybrid|manual|grey|York Autos|08/10/2026
+L00752|VAUXHALL Astra|2012|110.0k|2344|Petrol|manual|Red|Sheffield Car Centre|10/09/2026
+L00753|Volkswagen Golf|2021|39,589 miles|£9,755|petrol|manual|Black|Hull Vehicle Sales|22 Sep 2026
+L00754|TOYOTA C-HR|2018|66637|5766|Diesel|Auto|Black|Leeds Motors|2026-09-12
+L00755|volkswagen Polo|2014|92.9k|£3,938|Petrol|Manual|White|Hull Vehicle Sales|2026-11-20
+L00756|Ford  Fiesta|2012|110.5k|£2,414|Diesel |M|grey|York Autos|2026-11-23
+L00757|BMW 1 Series|2012|169,482 km|GBP 3,793.92|petrol|Auto|Blue|Hull Vehicle Sales|24/10/2026
+L00758|Ford Puma|2015|141,320 km|£4,125|Hybrid|Manual|Grey|Leeds Motors|25 Sep 2026
+L00759|nissan Juke|2018||5763|petrol|manual|Black|Leeds Motors|28 Sep 2026
+L00760|Vauxhall - CORSA|2021|36,043mi|8997|Petrol|Automatic|GREY|Sheffield Car Centre|13/09/2026
+L00761|V.W. Golf|2012|180,685 km|£3.1k|petrol|A|White|Sheffield Car Centre|01/11/2026
+L00762|VW Tiguan|2019|54,770 miles|9293|Diesel |Manual|Black|York Autos|06 Oct 2026
+L00763|B.M.W 1 Series|2020|49320|£10.3k|petrol|manual|Grey|Leeds Motors|2026-09-16
+L00764|Ford  Focus|2019|53366|£6.3k|Diesel |Automatic|Grey|York Autos|11 Sep 2026
+L00765|Toyta C-HR|2012|110,172mi|2578|Hybrid|M|Grey|Leeds Motors|08/11/2026
+L00766|Bmw 1 Series|2022|31.7k|18592|petrol|A|GREY|Leeds Motors|2026-11-11
+L00767|Ford  Fiesta|2020|47,198 miles|£8,327|petrol|Auto|White|Sheffield Car Centre|10/11/2026
+L00767|Ford  Fiesta|2020|47,198 miles|£8,327|petrol|Auto|White|Sheffield Car Centre|10/11/2026
+L00768|Vauxhal Astra|2016|81.3k|GBP 3,675.65|PETROL|Manual|Silver|Hull Vehicle Sales|04/09/2026
+L00768|Vauxhal Astra|2016|81.3k|GBP 3,675.65|PETROL|Manual|Silver|Hull Vehicle Sales|04/09/2026
+L00769|Ford  - KUGA|2018|65612|GBP 5,852.98|Diesel |A|Red|York Autos|2026-10-03
+L00770|Nissan - LEAF|2023|30189|£14.9k|Electric|Automatic|White|Sheffield Car Centre|08/11/2026
+L00771|Vauxhall Astra|2018|65,112 miles|GBP 5,506.32|Diesel|Automatic|Black|Hull Vehicle Sales|15 Oct 2026
+L00772|Ford Puma|2012|113,805 miles|2589|PETROL|Manual|GREY|Leeds Motors|25 Oct 2026
+L00773|Vauxhall Corsa|2021|37,941mi|GBP 7,481.23|petrol|Automatic|GREY|Hull Vehicle Sales|2026-11-01
+L00774|Vauxhal Corsa|2019|58,221mi|GBP 5,812.39|Diesel|Manual|grey|York Autos|2026-10-25
+L00775|Ford Fiesta|2024|30,505 km|£12,055|Petrol|A|Grey|York Autos|2026-11-19
+L00776|Bmw 1 Series|2017|119,687 km|£7.8k|Petrol|Automatic|Blue|Hull Vehicle Sales|2026-10-03
+L00777|BMW - 1 SERIES|2018|62.6k|£9.4k|Hybrid|A|Blue|Leeds Motors|2026-10-05
+L00778|NISSAN Juke|2013|103,238mi|GBP 3,112.16|petrol|manual|grey|Sheffield Car Centre|27/11/2026
+L00779|Vauxhal Astra|2013|107,008 miles|£2,482|Petrol|M|Red|York Autos|2026-11-17
+L00780|Ford  Fiesta|2015|88,591mi|3134|Petrol|Auto|Grey|Leeds Motors|27/10/2026
+L00781|Vauxhall Corsa|2022|28,929 miles|GBP 8,595.82|Diesel |Auto|Red|Leeds Motors|25/11/2026
+L00782|Toyota Corolla|2024|13138|GBP 16,615.22|Hybrid|Automatic|grey|York Autos|2026-10-14
+L00783|VAUXHALL - ASTRA|2015|137,968 km|£2,814|petrol|Auto|Blue|Leeds Motors|09/09/2026
+L00784|Ford - KUGA|2022|33846|£8,904|Petrol|Auto|Grey|Sheffield Car Centre|25 Oct 2026
+L00785|Vauxhal - ASTRA|2016|82177|4035|petrol|manual|Blue|York Autos|2026-09-22
+L00786|FORD Focus|unknown|163,672 km|2798|Petrol|M|Red|Hull Vehicle Sales|27/11/2026
+L00787|Vauxhall Corsa|2014|97.2k|£2,620|Petrol|M|Red|York Autos|12/10/2026
+L00788|V.W. Tiguan|2013|100,675mi|£3.5k|Hybrid|manual|White|Leeds Motors|21/11/2026
+L00789|B.M.W - 1 SERIES|2014|154,195 km|£4,397|Hybrid|A|Grey|Hull Vehicle Sales|26 Nov 2026
+L00790|Nissan - QASHQAI|2017|69,832mi|GBP 4,957.28|Hybrid|Automatic|Grey|Leeds Motors|2026-09-06
+L00791|BMW - 1 SERIES|2012|111493|GBP 3,558.77|PETROL|Automatic|Grey|Leeds Motors|16/11/2026
+L00792|V.W. Polo|2020|50,557mi|GBP 8,366.17|Petrol|Manual|White|Sheffield Car Centre|21 Oct 2026
+L00793|Toyta Yaris|2020|49,726 miles|8435|PETROL|Automatic|Grey|York Autos|2026-10-22
+L00794|Vauxhal Astra|2017|74.9k|£3.8k|petrol|Automatic|Black|Leeds Motors|2026-10-05
+L00795|ford - FIESTA|2016|80181|POA|Diesel|Automatic|Red|Leeds Motors|30 Sep 2026
+L00796|BMW X1|2013|100,676mi|£3,725|Petrol|M|GREY|York Autos|18 Nov 2026
+L00797|Volkswagen Tiguan|2012|179,203 km|GBP 2,872.40|Hybrid|Manual|Black|York Autos|24/10/2026
+L00798|FORD Focus|2024|15,536mi|14500|Diesel|A|GREY|York Autos|2026-09-21
+L00799|V.W. Golf|2013|103.8k|3128|PETROL|manual|Grey|Leeds Motors|25/09/2026
+L00800|ford Kuga|2024||GBP 12,409.70|Hybrid|M|Black|Hull Vehicle Sales|2026-09-17
+L00801|VW Polo|2021|43,769mi|£11,344|Diesel |manual|Black|Sheffield Car Centre|22/10/2026
+L00802|nissan Juke|2017|66,588mi|£5.6k|Diesel |Manual|White|York Autos|04/09/2026
+L00803|Vauxhall Corsa|2022|30,172 miles|GBP 10,100.17|Diesel|M|GREY|Leeds Motors|19 Oct 2026
+L00804|nissan Juke|2023|24,754 miles|£14,732|Hybrid|Auto|Silver|Hull Vehicle Sales|2026-10-17
+L00805|volkswagen Tiguan|2013|106,162 miles|3653|petrol|manual|Grey|York Autos|2026-10-29
+L00806|ford Puma|2013|102.4k|3045|Hybrid|Manual|Red|Sheffield Car Centre|09 Oct 2026
+L00807|Vauxhall - MOKKA|2016|122,961 km|3709|PETROL|Manual|Silver|Hull Vehicle Sales|2026-11-02
+L00808|Ford  Fiesta|2014|98555|£3.2k|petrol|Automatic|Black|Sheffield Car Centre|2026-10-03
+L00809|Nissan Juke|2017|71.9k|£5,696|Hybrid|Manual|Blue|Hull Vehicle Sales|06/11/2026
+L00810|VW Tiguan|2023|20188|£16,950|Hybrid|Manual|GREY|Hull Vehicle Sales|17/11/2026
+L00811|V.W. - TIGUAN|2021|42,035mi|10421|Hybrid|Manual|Black|Leeds Motors|03 Sep 2026
+L00812|ford Focus|2023|21.4k|£11.9k|Petrol|Auto|White|Hull Vehicle Sales|2026-11-13
+L00813|NISSAN - QASHQAI|2023|36,955 km|£11,746|petrol|Manual|White|Sheffield Car Centre|09 Nov 2026
+L00814|Toyta C-HR|2017|113,629 km|5292|petrol|A|White|Hull Vehicle Sales|08/11/2026
+L00815|TOYOTA Corolla|2017|73,923 miles|GBP 5,329.90|Diesel |Auto|Black|Sheffield Car Centre|24 Nov 2026
+L00816|Vauxhall Astra|2018|104,517 km|GBP 4,417.21|Hybrid|Auto|Blue|Hull Vehicle Sales|2026-10-24
+L00817|volkswagen Tiguan|2019|56,796 miles|POA|petrol|A|GREY|Hull Vehicle Sales|16 Nov 2026
+L00818|Toyta Yaris|2014|100,737 miles|£4,001|Diesel |manual|GREY|York Autos|03 Nov 2026
+L00819|VAUXHALL Corsa|2012|109,105mi|GBP 2,101.56|petrol|A|Grey|York Autos|2026-10-16
+L00820|Vauxhal Corsa|2016|76,691mi|£3,698|Petrol|manual|Red|Hull Vehicle Sales|21 Nov 2026
+L00821|nissan Leaf|2024|17201|14111|Electric|Manual|Grey|Leeds Motors|21/09/2026
+L00822|Vauxhal Corsa|2012|111,343 miles|£2.1k|Hybrid|Manual|Black|Leeds Motors|23 Sep 2026
+L00823|nissan Juke|2021|39,538 miles|£9,882|petrol|Manual|Grey|Leeds Motors|05/09/2026
+L00824|Toyota Corolla|2022|34,944mi|GBP 13,303.84|Petrol|Auto|grey|Leeds Motors|2026-10-01
+L00825|ford Kuga|2019|57145|6341|Diesel|M|grey|York Autos|02 Nov 2026
+L00826|B.M.W - 3 SERIES|2013|103,074mi|£3.7k|Diesel |Auto|grey|Hull Vehicle Sales|10/09/2026
+L00826|B.M.W - 3 SERIES|2013|103,074mi|£3.7k|Diesel |Auto|grey|Hull Vehicle Sales|10/09/2026
+L00827|Ford  - FIESTA|2012|111,538 miles|2473|Petrol|Manual|Blue|Hull Vehicle Sales|2026-09-01
+L00828|Volkswagen - POLO|2015|84,586mi|5077|Hybrid|Auto|Black|Leeds Motors|2026-10-25
+L00829|FORD Kuga|2013|106.4k|2395|PETROL|Automatic|GREY|Sheffield Car Centre|2026-09-04
+L00830|B.M.W 1 Series|2024|12407|25356|Petrol|M|Blue|York Autos|2026-10-04
+L00831|TOYOTA Yaris|2013|162,534 km|3337|Diesel |A|Grey|Sheffield Car Centre|15 Nov 2026
+L00832|V.W. Tiguan|2021|31.7k|£12.8k|Diesel|Automatic|Blue|Leeds Motors|18/10/2026
+L00833|nissan - LEAF|2016|82,319mi|£4,621|Electric|M|White|Hull Vehicle Sales|2026-11-03
+L00834|Vauxhal Corsa|2023|21.1k|11248|Hybrid|A|Black|Hull Vehicle Sales|2026-10-30
+L00835|volkswagen Polo|2024|17608|£16,195|Hybrid|Automatic|GREY|Leeds Motors|06 Nov 2026
+L00836|TOYOTA C-HR|2017|76,025mi|£6,118|PETROL|manual|grey|Leeds Motors|2026-10-04
+L00837|Toyota Corolla|2019|55364|POA|petrol|manual|GREY|Sheffield Car Centre|10/10/2026
+L00838|volkswagen - GOLF|2019|52,442mi|£7,430|Diesel|Auto|White|Hull Vehicle Sales|2026-10-12
+L00839|Vauxhall - MOKKA|2016|84,007 miles|3711|Hybrid|Automatic|Blue|Sheffield Car Centre|13 Sep 2026
+L00840|VAUXHALL Astra|2022|32,420mi|£10,352|PETROL|A|GREY|Sheffield Car Centre|13 Oct 2026
+L00841|Vauxhal Astra|2024|17.2k|£11,586|PETROL|manual|grey|Leeds Motors|2026-11-18
+L00842|Ford  Focus|2021|37,657 miles|£9,422|Hybrid|Manual|Black|Sheffield Car Centre|03/09/2026
+L00842|Ford  Focus|2021|37,657 miles|£9,422|Hybrid|Manual|Black|Sheffield Car Centre|03/09/2026
+L00843|Volkswagen Polo|2012|110,696 miles|£2.8k|PETROL|Auto|Red|Leeds Motors|2026-09-21
+L00844|Vauxhall Mokka|unknown|116.6k|£2,227|Diesel|Automatic|Blue|Leeds Motors|26/11/2026
+L00845|BMW X1|2023|23.0k|GBP 21,234.10|Hybrid|A|Red|York Autos|25 Sep 2026
+L00845|BMW X1|2023|23.0k|GBP 21,234.10|Hybrid|A|Red|York Autos|25 Sep 2026
+L00846|Toyota Corolla|2018|62,551 miles|GBP 6,937.34|PETROL|M|Silver|Hull Vehicle Sales|06 Nov 2026
+L00846|Toyota Corolla|2018|62,551 miles|GBP 6,937.34|PETROL|M|Silver|Hull Vehicle Sales|06 Nov 2026
+L00847|B.M.W 1 Series|2022|32.5k|14411|petrol|Manual|Blue|York Autos|2026-09-03
+L00848|V.W. Golf|2017|73.7k|£5,284|petrol|Manual|grey|Sheffield Car Centre|2026-09-28
+L00849|VAUXHALL Corsa|2014|99,280 miles|GBP 3,189.05|PETROL|Auto|grey|Sheffield Car Centre|29 Nov 2026
+L00850|V.W. Polo|2015|86865|£4.0k|Hybrid|Manual|Blue|Leeds Motors|21 Sep 2026
+L00851|BMW - 1 SERIES|2016|83,102 miles|£7,132|PETROL|M|Silver|York Autos|2026-09-27
+L00852|Nissan Juke|2017|72,621mi|5550|PETROL|Manual|Black|Sheffield Car Centre|25/09/2026
+L00853|Ford  Fiesta|2014|98.1k|GBP 3,370.77|Petrol|Manual|grey|Leeds Motors|24 Sep 2026
+L00854|nissan Qashqai|2015|88458|4324|Hybrid|A|White|Hull Vehicle Sales|2026-10-12
+L00855|volkswagen Tiguan|2021|35250|£11,572|Petrol|Manual|Grey|York Autos|21 Nov 2026
+L00856|V.W. Polo|2017|74,611mi|GBP 5,942.52|petrol|Manual|grey|Sheffield Car Centre|2026-11-21
+L00857|Toyta Yaris|2024|18,940 miles|GBP 13,981.57|Diesel |Automatic|Black|York Autos|18/09/2026
+L00858|volkswagen Polo|2014|92.8k|£4,357|Diesel |Auto|Black|Leeds Motors|09/10/2026
+L00859|VAUXHALL Mokka|2021|43,860 miles|6841|Petrol|Manual|Silver|Leeds Motors|2026-09-11
+L00860|B.M.W - X1|2016|76,657mi|£6.6k|Diesel|Automatic|Silver|York Autos|2026-09-13
+L00861|volkswagen - GOLF|2019|55,561mi|£9.0k|Diesel|manual|Silver|Hull Vehicle Sales|23/10/2026
+L00862|B.M.W - 3 SERIES|2020|82,440 km|£10,930|Petrol|manual|Red|Sheffield Car Centre|23 Oct 2026
+L00863|Vauxhal Astra|2015|81,465 miles|£2,976|Hybrid|Automatic|Red|Sheffield Car Centre|2026-11-27
+L00864|VW - POLO|2021|40,407mi|GBP 10,591.20|Hybrid|Automatic|Grey|York Autos|22 Sep 2026
+L00865|FORD Focus|2019|58516|GBP 6,879.55|Diesel |Manual|Blue|Hull Vehicle Sales|24/10/2026
+L00866|Toyota - YARIS|2014|97295|£3,900|Petrol|Manual|Black|York Autos|2026-10-25
+L00867|Bmw 3 Series|2024|34,675 km|21823|Hybrid|manual|grey|York Autos|2026-11-16
+L00868|VAUXHALL Mokka|2022|36482|£9.6k|PETROL|manual|Blue|Leeds Motors|21/10/2026
+L00869|BMW 1 Series|2024|16681|£25,219|Petrol|M|Grey|York Autos|2026-11-09
+L00870|nissan - LEAF|2023|39,283 km|POA|Electric|Automatic|Silver|Hull Vehicle Sales|2026-09-06
+L00871|BMW X1|2020|53,122mi|£11.2k|Hybrid|M|Silver|Sheffield Car Centre|2026-09-05
+L00872|Bmw 3 Series|2020|48,287mi|POA|Hybrid|manual|Blue|Sheffield Car Centre|08 Sep 2026
+L00873|VW Golf|2017|70365|6906|Hybrid|M|Grey|Hull Vehicle Sales|22/09/2026
+L00874|Vauxhal Corsa|2018|109,318 km|£4.9k|Hybrid|A|Grey|Hull Vehicle Sales|05/09/2026
+L00875|B.M.W - X1|2013|102,045mi|£4.0k|petrol|A|Red|York Autos|12/10/2026
+L00876|Nissan Juke|2013|107,477 miles|£2.6k|Diesel|manual|Silver|Hull Vehicle Sales|10 Sep 2026
+L00877|Volkswagen Tiguan|2019|58,092mi|£7.8k|Hybrid|manual|Red|York Autos|09/09/2026
+L00878|Toyota - C-HR|2017|110,081 km|6241|Hybrid|Manual|grey|Hull Vehicle Sales|2026-10-30
+L00879|Bmw X1|2020|78,506 km|£12,130|PETROL|A|Black|Sheffield Car Centre|27/09/2026
+L00880|Vauxhal Mokka|2014|96703|GBP 3,108.81|petrol|Automatic|Blue|Hull Vehicle Sales|15 Nov 2026
+L00881|Volkswagen Tiguan|2014|93.5k|4194|Diesel|M|Blue|York Autos|17 Oct 2026
+L00882|Toyta Yaris|2024|26,785 km|£14,399|Petrol|Manual|grey|Leeds Motors|02 Sep 2026
+L00883|FORD Focus|2022|32017|GBP 11,830.14|Diesel|Manual|Blue|Leeds Motors|28/11/2026
+L00884|nissan Juke|2015|147,786 km|3738|Petrol|Auto|White|York Autos|13/09/2026
+L00885|VAUXHALL Mokka|2012|114069|£2.0k|Hybrid|A|Grey|Hull Vehicle Sales|23/09/2026
+L00886|Vauxhal Mokka|2021|73,019 km|£6,803|Petrol|M|Red|Leeds Motors|07/10/2026
+L00887|Vauxhall Corsa|2017|67,751mi|£4,969|PETROL|Auto|Black|Hull Vehicle Sales|27 Oct 2026
+L00888|FORD Puma|2021|40.1k|GBP 8,931.16|Hybrid|A|grey|Hull Vehicle Sales|06 Nov 2026
+L00889|Ford  Puma|2015|84.0k|GBP 3,436.02|Hybrid|Auto|Black|Sheffield Car Centre|2026-10-28
+L00890|NISSAN Leaf|2015|87,950mi|£3.7k|Electric|Automatic|White|Sheffield Car Centre|07 Sep 2026
+L00891|Bmw X1|2023|27.1k|GBP 21,374.83|Petrol|M|GREY|Leeds Motors|18/11/2026
+L00892|VAUXHALL Mokka|2021|63,809 km|£8,383|Diesel |M|Blue|Leeds Motors|21/09/2026
+L00893|NISSAN Qashqai|2017|72.3k|£6.1k|Hybrid|Automatic|White|Leeds Motors|2026-11-12
+L00894|NISSAN Leaf|2020|50.5k|8010|Electric|manual|White|York Autos|2026-10-10
+L00895|B.M.W 3 Series|2016|126,058 km|6495|Diesel|manual|Blue|Sheffield Car Centre|22 Oct 2026
+L00896|VAUXHALL Astra|2016|82,807mi|£4.2k|PETROL|A|grey|Hull Vehicle Sales|2026-09-09
+L00897|Ford Focus|2019||£6.5k|Hybrid|M|Silver|Leeds Motors|2026-11-19
+L00898|VAUXHALL Astra|2024|18,579 km|£13.6k|petrol|A|Silver|Hull Vehicle Sales|01 Sep 2026
+L00899|B.M.W 3 Series|2014|158,375 km|4856|Hybrid|manual|Black|Leeds Motors|19 Oct 2026
+L00900|VAUXHALL Mokka|2022|30148|£9,587|Petrol|Automatic|Blue|Hull Vehicle Sales|18 Sep 2026
+L00901|Nissan Leaf|2014|93,418mi|£3,082|Electric|M|Blue|Leeds Motors|08 Nov 2026
+L00902|volkswagen Polo|2014|162,058 km|4142|PETROL|M|Blue|Sheffield Car Centre|2026-09-16
+L00903|Toyta - YARIS|2019|55,785mi|7308|PETROL|Auto|Black|Hull Vehicle Sales|30/10/2026
+L00904|Toyta - C-HR|2020|78,305 km|POA|Hybrid|Manual|grey|Sheffield Car Centre|23 Oct 2026
+L00905|B.M.W 3 Series|2014|97,547mi|£4,734|Diesel |Manual|White|Leeds Motors|2026-09-05
+L00906|Toyota C-HR|2023|40,270 km|£14,922|Diesel |manual|Silver|York Autos|09/09/2026
+L00907|Toyota C-HR|2023|24431|GBP 13,520.01|Petrol|M|grey|Hull Vehicle Sales|17 Nov 2026
+L00908|volkswagen Golf|2019|51,762 miles|£9.4k|Diesel |Auto|Red|York Autos|17 Sep 2026
+L00909|VAUXHALL - MOKKA|unknown|64,959mi|5307|Diesel|Manual|grey|Hull Vehicle Sales|18/09/2026
+L00909|VAUXHALL - MOKKA|unknown|64,959mi|5307|Diesel|Manual|grey|Hull Vehicle Sales|18/09/2026
+L00910|Nissan Qashqai|2023|22,519 miles|GBP 11,493.81|Diesel |manual|Grey|Leeds Motors|08 Nov 2026
+L00911|Ford Puma|2012|183,471 km|£2,026|Hybrid|A|Silver|Sheffield Car Centre|2026-11-05
+L00912|Volkswagen - TIGUAN|2019|54,360 miles|£7,428|PETROL|M|GREY|Sheffield Car Centre|2026-10-11
+L00913|VAUXHALL Corsa|2019|54,718mi|£5,589|Hybrid|Auto|Blue|Leeds Motors|09 Sep 2026
+L00914|TOYOTA Yaris|2020|50,277 miles|£9,125|PETROL|A|Blue|Sheffield Car Centre|03/09/2026
+L00915|TOYOTA Corolla|2023|21,608mi|£12,806|Hybrid|Manual|GREY|Sheffield Car Centre|19 Nov 2026
+L00916|B.M.W X1|2022|37,550 miles|GBP 17,281.24|Diesel|Automatic|Black|Leeds Motors|2026-09-23
+L00917|Bmw 3 Series|2014|157,353 km|£5,004|PETROL|Auto|Red|York Autos|16/11/2026
+L00918|B.M.W 1 Series|2014|154,375 km|5241|Petrol|A|Silver|Sheffield Car Centre|02 Sep 2026
+L00919|BMW 3 Series|2019|51646|£9,728|PETROL|A|GREY|Leeds Motors|05/09/2026
+L00920|BMW 3 Series|2016|128,206 km|£6.0k|PETROL|Automatic|Red|York Autos|2026-11-08
+L00921|FORD Focus|2015|84.6k|3924|Diesel |M|Blue|Hull Vehicle Sales|11 Nov 2026
+L00922|Vauxhal Mokka|2019|60217|6043|Diesel |Auto|Blue|Leeds Motors|2026-10-11
+L00923|NISSAN - LEAF|2013|104,118mi|GBP 3,364.99|Electric|Automatic|Grey|York Autos|16 Oct 2026
+L00924|VAUXHALL - ASTRA|2023|22509|11135|Petrol|M|Blue|Leeds Motors|05/09/2026
+L00925|NISSAN Leaf|2024|16625|14805|Electric|A|Black|Sheffield Car Centre|2026-10-05
+L00926|TOYOTA C-HR|2019|52315|GBP 7,201.06|Petrol|Manual|Silver|Hull Vehicle Sales|2026-09-30
+L00927|nissan Qashqai|2019|56202|POA|Diesel|A|grey|York Autos|29 Sep 2026
+L00928|Bmw X1|2021|41.3k|£15.3k|petrol|A|Blue|Sheffield Car Centre|22/10/2026
+L00929|Toyota Yaris|2012|109033|£3.0k|Diesel |A|Black|Leeds Motors|12 Sep 2026
+L00930|VW Golf|2018|103,484 km|£7,554|Petrol|Auto|GREY|Leeds Motors|10 Nov 2026
+L00931|BMW X1|2014|157,995 km|£4.7k|Diesel |Auto|White|Sheffield Car Centre|25/11/2026
+L00932|ford Focus|2017|68,749mi|£4,691|Diesel|Automatic|Black|Hull Vehicle Sales|16 Oct 2026
+L00933|ford Fiesta|2012|178,862 km|£2,004|Hybrid|Manual|White|Sheffield Car Centre|24/11/2026
+L00934|VAUXHALL - MOKKA|2022|33799|£9.4k|Petrol|A|GREY|York Autos|2026-10-22
+L00935|FORD Kuga|2015|86,640 miles|£4.1k|Diesel |Auto|Black|Sheffield Car Centre|22/11/2026
+L00936|Vauxhal Mokka|2015|88.8k|POA|Petrol|A|Red|Sheffield Car Centre|12/11/2026
+L00937|ford Fiesta|2023|29,117mi|13479|Hybrid|Automatic|GREY|York Autos|2026-09-28
+L00938|nissan Juke|2016|125,506 km|£5.0k|Hybrid|A|grey|York Autos|2026-11-20
+L00939|B.M.W X1|2018|109,222 km|8037|Hybrid|Auto|Grey|Sheffield Car Centre|08 Nov 2026
+L00940|Ford  Focus|2023|23,014 miles|£13.1k|Diesel|Manual|Red|York Autos|23/10/2026
+L00941|NISSAN Qashqai|2013|102,400 miles|£3.2k|petrol|Manual|Silver|Leeds Motors|26/10/2026
+L00942|BMW 3 Series|2013|105,452 miles|£4,288|Diesel|M|Black|Leeds Motors|30 Sep 2026
+L00943|Vauxhall Mokka|2017||£5.0k|petrol|manual|grey|Hull Vehicle Sales|12 Nov 2026
+L00944|VW Tiguan|2019|56,709 miles|GBP 9,040.54|Diesel |manual|Black|Sheffield Car Centre|29 Nov 2026
+L00945|Toyta Corolla|2024|31,586 km|16642|Petrol|manual|Black|York Autos|06/10/2026
+L00946|Nissan Qashqai|2017|68,318 miles|POA|Hybrid|Automatic|grey|Sheffield Car Centre|06 Oct 2026
+L00947|Toyta Yaris|2014|149,768 km|3141|Hybrid|A|Red|Sheffield Car Centre|2026-09-21
+L00948|ford Kuga|2018|72,926 miles|GBP 5,005.54|Hybrid|Auto|Black|York Autos|29 Oct 2026
+L00949|Toyota C-HR|2014|94,434 miles|£3,872|Diesel |Automatic|White|Hull Vehicle Sales|2026-10-12
+L00950|NISSAN Leaf|2014|97667|3019|Electric|Auto|White|Leeds Motors|2026-11-12
+L00950|NISSAN Leaf|2014|97667|3019|Electric|Auto|White|Leeds Motors|2026-11-12
+L00951|nissan Qashqai|2014|93.9k|GBP 3,056.21|Hybrid|manual|Red|Sheffield Car Centre|22/10/2026
+L00952|nissan Qashqai|2022|30.1k|£10,816|Diesel|Automatic|Black|Leeds Motors|15/10/2026
+L00953|Bmw - 3 SERIES|2021|34.2k|£13.8k|petrol|M|Red|Hull Vehicle Sales|27/10/2026
+L00954|VW Golf|2015|87246|4075|petrol|manual|GREY|Sheffield Car Centre|14 Sep 2026
+L00955|NISSAN Qashqai|2014|143,390 km|£3,248|Hybrid|M|Silver|Sheffield Car Centre|22/11/2026
+L00956|TOYOTA C-HR|2017|71979|£5.6k|PETROL|A|Red|York Autos|25/09/2026
+L00957|Vauxhall - MOKKA|2018|61.5k|4567|Diesel |Automatic|Red|Sheffield Car Centre|2026-09-07
+L00958|VAUXHALL Corsa|unknown|11.9k|12169|Hybrid|manual|Red|Sheffield Car Centre|09 Oct 2026
+L00959|BMW 3 Series|2019|55047|9520|Hybrid|A|Blue|Hull Vehicle Sales|27/10/2026
+L00960|BMW X1|2023|29,925 miles|GBP 20,664.53|Diesel |Manual|Blue|Leeds Motors|2026-10-20
+L00961|BMW 3 Series|2021|32,013mi|GBP 12,001.38|petrol|Manual|Silver|Leeds Motors|2026-11-16
+L00962|V.W. Tiguan|2012|112875|GBP 2,577.77|Petrol|A|White|Sheffield Car Centre|21/09/2026
+L00963|nissan - LEAF|2019|62344|GBP 7,832.63|Electric|Auto|grey|Hull Vehicle Sales|28/11/2026
+L00964|VW Tiguan|2012|112,884 miles|£3.2k|Hybrid|Manual|grey|Hull Vehicle Sales|2026-11-04
+L00965|Toyta Yaris|2016|77,050mi|£5.2k|Hybrid|M|White|York Autos|17 Nov 2026
+L00966|volkswagen - GOLF|2023|25388|£16,047|Hybrid|M|Silver|York Autos|25 Nov 2026
+L00967|TOYOTA Yaris|2020|42,105mi|GBP 9,979.07|Diesel|Automatic|Blue|Sheffield Car Centre|20/09/2026
+L00968|Vauxhal Astra|2014|96,682 miles|£2,785|Hybrid|M|Silver|Hull Vehicle Sales|03/11/2026
+L00969|V.W. Tiguan|2016|77.9k|5429|PETROL|Manual|White|York Autos|2026-10-28
+L00970|Volkswagen Golf|2018|65191|£7.2k|Diesel |Auto|Silver|Hull Vehicle Sales|15 Sep 2026
+L00971|TOYOTA C-HR|2017|70,807mi|5240|Hybrid|Auto|Blue|Leeds Motors|19 Oct 2026
+L00972|nissan Qashqai|2020|51171|GBP 9,319.37|Petrol|manual|Red|Hull Vehicle Sales|2026-09-23
+L00973|B.M.W X1|2018|65.3k|GBP 7,760.79|Petrol|A|GREY|Hull Vehicle Sales|20/09/2026
+L00974|nissan Qashqai|2013|101,406mi|2821|Hybrid|M|Red|Hull Vehicle Sales|2026-11-16
+L00974|nissan Qashqai|2013|101,406mi|2821|Hybrid|M|Red|Hull Vehicle Sales|2026-11-16
+L00975|Nissan Juke|2020|69,735 km|£8,609|petrol|A|grey|Hull Vehicle Sales|2026-11-13
+L00976|ford Focus|2021|38,567mi|£9,127|Hybrid|Automatic|grey|Hull Vehicle Sales|08 Oct 2026
+L00977|Bmw X1|2013|171,549 km|£4,027|PETROL|manual|grey|Leeds Motors|26 Oct 2026
+L00978|NISSAN Qashqai|2020|51,993 miles|£9.7k|Petrol|Automatic|White|Leeds Motors|2026-11-01
+L00979|TOYOTA Yaris|2019|59,878mi|£7,753|Hybrid|Automatic|GREY|York Autos|15 Nov 2026
+L00980|TOYOTA Corolla|2018|64.3k|POA|Diesel|A|Red|Hull Vehicle Sales|21 Oct 2026
+L00981|Nissan - QASHQAI|2022|33030|GBP 12,464.21|Petrol|Automatic|Black|Hull Vehicle Sales|21 Nov 2026
+L00981|Nissan - QASHQAI|2022|33030|GBP 12,464.21|Petrol|Automatic|Black|Hull Vehicle Sales|21 Nov 2026
+L00982|BMW X1|unknown|16.5k|£22.2k|Hybrid|M|Silver|Leeds Motors|2026-09-28
+L00983|FORD Fiesta|2022|26.4k|£10.4k|Diesel|Automatic|Silver|Leeds Motors|15/11/2026
+L00984|Toyta C-HR|2016||4883|Hybrid|M|Silver|York Autos|2026-10-02
+L00985|volkswagen - POLO|2014|155,191 km|£3.4k|Diesel |M|grey|Sheffield Car Centre|10 Oct 2026
+L00986|TOYOTA Yaris|2022|34264|GBP 13,588.43|petrol|Auto|Black|Sheffield Car Centre|03/09/2026
+L00987|TOYOTA C-HR|2019|60,144 miles|£7,430|Diesel|M|Grey|Leeds Motors|17 Nov 2026
+L00988|Toyota Corolla|2022|29903|GBP 12,662.94|Diesel |A|grey|Hull Vehicle Sales|07 Oct 2026
+L00989|Volkswagen Polo|2012|109,570mi|£2,837|Diesel |Automatic|White|York Autos|18 Nov 2026
+L00990|Ford  Focus|2024|16,434 miles|GBP 12,626.57|PETROL|manual|Blue|York Autos|2026-10-13
+L00991|Nissan Leaf|2021||£10.9k|Electric|Automatic|Silver|York Autos|19 Sep 2026
+L00992|BMW - 1 SERIES|2014|97.3k|5515|Petrol|Auto|Black|Hull Vehicle Sales|10/09/2026
+L00993|Toyota Corolla|2022|30,793 miles|10331|Diesel|A|Red|York Autos|2026-11-14
+L00994|Bmw X1|2018|62,254 miles|£8.7k|Diesel|manual|Grey|Leeds Motors|2026-10-25
+L00995|B.M.W X1|2017|109,888 km|£7.0k|Petrol|manual|Red|Leeds Motors|2026-11-18
+L00996|Toyota Corolla|2022|58,960 km|11465|PETROL|Automatic|Grey|Hull Vehicle Sales|13/10/2026
+L00997|NISSAN Leaf|2012|185,543 km|£2,821|Electric|A|White|Sheffield Car Centre|2026-11-03
+L00998|Ford Focus|2019|51,909mi|£6,119|Diesel |Automatic|GREY|Hull Vehicle Sales|02 Sep 2026
+L00999|Vauxhall - ASTRA|2024|15,028 miles|£13.1k|Hybrid|Automatic|Red|Leeds Motors|2026-09-21
+L01000|Toyota Yaris|2022|30,659 miles|GBP 10,245.34|PETROL|Auto|Grey|Sheffield Car Centre|2026-10-01
+L01001|VW Polo|2022||GBP 11,684.44|Diesel |manual|GREY|Hull Vehicle Sales|03 Oct 2026
+L01002|ford - PUMA|2015|88.6k|GBP 3,965.13|petrol|A|Grey|Leeds Motors|15/10/2026
+L01003|Vauxhall Corsa|2015|86711|£3,035|PETROL|manual|White|Hull Vehicle Sales|10 Nov 2026
+L01004|TOYOTA - C-HR|2021|57,672 km|£9.8k|Diesel|Manual|Black|York Autos|2026-10-08
+L01005|NISSAN Juke|2012|108.5k|GBP 2,868.93|Diesel|Auto|Red|York Autos|07 Oct 2026
+L01006|TOYOTA Corolla|2012|107,461mi|2673|Hybrid|Automatic|White|Sheffield Car Centre|06/09/2026
+L01007|nissan Leaf|2017|65,801mi|£6,105|Electric|Auto|White|Sheffield Car Centre|2026-09-17
+L01008|Volkswagen Golf|2024|12,720 miles|£19.3k|petrol|M|Silver|York Autos|28/09/2026
+L01009|nissan - QASHQAI|2020|46,999mi|£8,000|Diesel|Automatic|Red|Hull Vehicle Sales|2026-09-02
+L01010|Nissan Qashqai|2012|175,852 km|£2,404|petrol|Manual|Grey|Hull Vehicle Sales|29 Sep 2026
+L01011|Ford Focus|2017|120,707 km|£4,296|Hybrid|manual|White|Sheffield Car Centre|2026-09-07
+L01012|NISSAN Qashqai|2019|60,390 miles|£6,968|Petrol|Auto|Black|Hull Vehicle Sales|29/10/2026
+L01013|NISSAN Juke|2021|36.6k|GBP 9,446.81|Petrol|M|Red|Hull Vehicle Sales|17/11/2026
+L01014|ford Fiesta|2017|73,724mi|£4.4k|Diesel|Manual|White|Sheffield Car Centre|22 Oct 2026
+L01015|Nissan Juke|2013|112.7k|3354|Hybrid|manual|GREY|Leeds Motors|2026-10-24
+L01016|NISSAN Leaf|2019|54,755 miles|7717|Electric|A|Black|York Autos|29 Nov 2026
+L01017|VW Tiguan|2014|94.2k|3598|Diesel |manual|Black|Sheffield Car Centre|13/10/2026
+L01018|Ford Kuga|2013|106,172 miles|GBP 2,568.90|PETROL|Automatic|Red|Hull Vehicle Sales|09/11/2026
+L01019|Vauxhall - ASTRA|2015|87010|3024|Diesel |Manual|Grey|Leeds Motors|19/11/2026
+L01020|B.M.W - X1|2013|172,529 km|£3,953|Diesel |manual|GREY|Hull Vehicle Sales|20 Sep 2026
+L01021|volkswagen Golf|2024|14838|£18,525|Petrol|manual|Red|Sheffield Car Centre|13/10/2026
+L01022|BMW - X1|2014|158,151 km|GBP 5,458.85|Petrol|Auto|Red|York Autos|2026-11-09
+L01022|BMW - X1|2014|158,151 km|GBP 5,458.85|Petrol|Auto|Red|York Autos|2026-11-09
+L01023|NISSAN - QASHQAI|2024|22.8k|GBP 16,602.36|PETROL|manual|Silver|Hull Vehicle Sales|05/11/2026
+L01024|Bmw 3 Series|2014|97,194 miles|£4.7k|PETROL|M|Black|Sheffield Car Centre|08 Oct 2026
+L01025|V.W. Tiguan|2015|88,318 miles|£4.2k|petrol|Automatic|Silver|Sheffield Car Centre|2026-09-09
+L01026|Nissan Juke|2019|58.1k|GBP 6,966.26|petrol|Automatic|Black|Hull Vehicle Sales|14 Oct 2026
+L01027|Nissan Leaf|2015|133,173 km|£4.0k|Electric|Auto|White|Hull Vehicle Sales|14 Sep 2026
+L01028|Ford - PUMA|2014|95,408mi|£3.1k|Hybrid|Auto|Red|York Autos|24 Sep 2026
+L01029|Nissan Qashqai|2022|26,134mi|GBP 11,052.67|Petrol|Auto|Silver|Sheffield Car Centre|2026-11-11
+L01030|VW - POLO|2015|82,719 miles|GBP 4,820.92|Hybrid|M|GREY|Hull Vehicle Sales|05/11/2026
+L01031|Toyota Corolla|2021|40,337 miles|11342|PETROL|A|Red|Hull Vehicle Sales|2026-11-18
+L01032|NISSAN - LEAF|2013|105.2k|3224|Electric|Manual|Red|Hull Vehicle Sales|2026-09-27
+L01033|BMW 3 Series|2015|138,678 km|GBP 5,521.78|Petrol|Automatic|Silver|York Autos|02 Nov 2026
+L01034|Ford Fiesta|2014|95.3k|POA|Diesel |Auto|White|York Autos|17 Sep 2026
+L01035|Vauxhall - ASTRA|2012|109138|1794|Diesel|Automatic|Black|York Autos|25 Sep 2026
+L01036|NISSAN Juke|2017|71847|GBP 5,020.66|Diesel |Auto|Grey|York Autos|31 Oct 2026
+L01037|V.W. Golf|2015|85.8k|£4.6k|Hybrid|Auto|Black|Sheffield Car Centre|2026-09-03
+L01038|Toyota Corolla|2014|149,846 km|£3,738|Diesel |A|Black|Sheffield Car Centre|2026-11-04
+L01039|Vauxhall Corsa|2021|40,441mi|£7,526|Hybrid|A|Black|Sheffield Car Centre|07/09/2026
+L01040|Vauxhal Corsa|2015|88704|GBP 3,597.64|Diesel|Auto|GREY|Leeds Motors|2026-11-15
+L01041|B.M.W - 1 SERIES|2017|74,393mi|GBP 8,702.28|Petrol|Manual|Silver|York Autos|2026-10-30
+L01042|VAUXHALL Corsa|2013|99,833mi|£2.7k|petrol|Manual|Silver|Sheffield Car Centre|16/11/2026
+L01043|Ford  Puma|2019|56,591 miles|£7,590|Hybrid|Automatic|Red|Sheffield Car Centre|08 Oct 2026
+L01044|nissan Qashqai|2018|100,937 km|7115|petrol|manual|Grey|Hull Vehicle Sales|2026-10-18
+L01045|V.W. Polo|2022|53,785 km|£12,942|Diesel |M|GREY|Sheffield Car Centre|2026-11-27
+L01046|Ford - PUMA|2018|63655|£5.7k|Diesel|manual|grey|York Autos|2026-10-30
+L01047|VAUXHALL Astra|2022|33.9k|£9.8k|Hybrid|A|Silver|York Autos|23/10/2026
+L01048|Ford  - FOCUS|2012|182,507 km|GBP 2,300.98|Diesel|Automatic|White|Hull Vehicle Sales|24 Nov 2026
+L01049|Toyota Yaris|2012|113.6k|£2.3k|petrol|A|Black|Leeds Motors|11/11/2026
+L01050|Vauxhall Corsa|2013|165,958 km|GBP 2,354.16|Petrol|Automatic|Red|Leeds Motors|25/11/2026
+L01051|V.W. Golf|2017|116,240 km|GBP 6,548.08|Diesel|M|grey|Sheffield Car Centre|16 Oct 2026
+L01052|Toyota Yaris|2015|87,721mi|GBP 3,815.61|Hybrid|Auto|Silver|Leeds Motors|14/10/2026
+L01053|TOYOTA - COROLLA|2013|108,270mi|GBP 3,349.60|Petrol|Manual|Black|York Autos|09/09/2026
+L01054|TOYOTA C-HR|2015|91,537 miles|£4.7k|Hybrid|Auto|grey|York Autos|2026-10-06
+L01055|Vauxhall Astra|2012|112,528mi|2223|PETROL|A|Red|York Autos|29/11/2026
+L01056|FORD Kuga|2012|115,933mi|2349|Diesel |Auto|Grey|York Autos|28 Oct 2026
+L01057|Toyota Yaris|2015|91.6k|4249|Hybrid|M|Silver|York Autos|27/10/2026
+L01058|Vauxhall Corsa|2022|25,621mi|9766|Diesel |Auto|Silver|York Autos|16 Sep 2026
+L01058|Vauxhall Corsa|2022|25,621mi|9766|Diesel |Auto|Silver|York Autos|16 Sep 2026
+L01059|volkswagen - POLO|2022|49,859 km|£14.9k|petrol|M|Red|Sheffield Car Centre|2026-09-24
+L01060|Toyota Corolla|2018|62.1k|£7.1k|Hybrid|Automatic|Black|York Autos|20/10/2026
+L01061|Toyta - C-HR|2023|37,225 km|£13,141|Diesel |M|GREY|Hull Vehicle Sales|05/10/2026
+L01062|BMW X1|2013|103.1k|3902|petrol|A|White|Sheffield Car Centre|07/11/2026
+L01063|VAUXHALL Mokka|2015|145,579 km|£2.8k|Diesel |manual|White|Leeds Motors|2026-09-08
+L01064|Ford  Puma|2020|75,964 km|7615|Hybrid|Manual|Black|Leeds Motors|19/10/2026
+L01065|FORD Kuga|2018|61,996mi|5368|Hybrid|Auto|Grey|Leeds Motors|22/09/2026
+L01066|TOYOTA Yaris|2019|86,346 km|GBP 7,777.58|PETROL|manual|grey|York Autos|2026-11-05
+L01067|Vauxhal Astra|2018|98,264 km|£5,731|Hybrid|A|Red|Hull Vehicle Sales|14/09/2026
+L01068|B.M.W 1 Series|2020|47,167mi|£13,418|PETROL|Auto|Red|Sheffield Car Centre|18 Nov 2026
+L01069|BMW 1 Series|2021|39,861mi|£12,423|PETROL|Manual|Red|York Autos|2026-11-21
+L01070|BMW X1|2023|26234|GBP 19,973.42|PETROL|A|GREY|York Autos|24 Nov 2026
+L01071|Toyta - YARIS|2024|12,861 miles|15947|Hybrid|Auto|Black|Leeds Motors|2026-10-12
+L01072|FORD Fiesta|2022|45,563 km|GBP 10,900.20|Diesel |manual|Black|Hull Vehicle Sales|04 Oct 2026
+L01073|BMW X1|2012|112,408mi|£3,120|Hybrid|A|White|Hull Vehicle Sales|2026-09-26
+L01074|V.W. Tiguan|2020|47,180 miles|£10.4k|Hybrid|manual|grey|Hull Vehicle Sales|2026-09-01
+L01075|Nissan Juke|2023|21,632 miles|11440|petrol|Automatic|Red|York Autos|18 Nov 2026
+L01076|BMW X1|2018|65,857 miles|£9.7k|Hybrid|Manual|Red|York Autos|18 Nov 2026
+L01076|BMW X1|2018|65,857 miles|£9.7k|Hybrid|Manual|Red|York Autos|18 Nov 2026
+L01077|Toyota C-HR|2018|63,800mi|£5,640|Petrol|M|GREY|York Autos|2026-09-07
+L01078|V.W. Polo|2020|46,532 miles|GBP 11,152.03|PETROL|Auto|Red|Sheffield Car Centre|15 Oct 2026
+L01079|V.W. - POLO|2020|45,845mi|£8,416|Diesel|A|Silver|Leeds Motors|2026-10-07
+L01079|V.W. - POLO|2020|45,845mi|£8,416|Diesel|A|Silver|Leeds Motors|2026-10-07
+L01080|Vauxhal Astra|2016|75,616 miles|3510|Diesel|Automatic|GREY|York Autos|2026-09-22
+L01081|Nissan Juke|2013|159,688 km|£3,377|petrol|Auto|Red|York Autos|13 Oct 2026
+L01082|TOYOTA Yaris|2021|54,479 km|£11.8k|Diesel|Manual|Blue|Hull Vehicle Sales|02/11/2026
+L01083|NISSAN - LEAF|2020|45,884 miles|7722|Electric|manual|Black|Sheffield Car Centre|29/11/2026
+L01084|TOYOTA Corolla|2024|18.4k|£17.2k|Hybrid|M|GREY|York Autos|2026-11-21
+L01085|Nissan Juke|2017|69.1k|£5,341|Diesel |A|Black|Leeds Motors|29 Nov 2026
+L01086|Vauxhal Corsa|2017|66.6k|£5.0k|Hybrid|Automatic|Red|Leeds Motors|02 Oct 2026
+L01087|Vauxhal Mokka|2022|35,929 miles|£8.4k|Diesel |Auto|Silver|Leeds Motors|06/10/2026
+L01088|Vauxhall Mokka|2023|39,972 km|GBP 10,587.03|petrol|Manual|Grey|Hull Vehicle Sales|18/11/2026
+L01089|Toyta Corolla|2017|65.8k|6481|Diesel|Automatic|Blue|Hull Vehicle Sales|2026-10-08
+L01090|nissan - JUKE|2014|96760|£3,129|Hybrid|manual|Blue|Hull Vehicle Sales|2026-11-27
+L01091|BMW - 1 SERIES|2013|110,831 miles|£3,856|PETROL|Auto|White|Hull Vehicle Sales|2026-10-19
+L01092|Toyota Yaris|2014|162,291 km|3275|Hybrid|manual|Blue|Leeds Motors|2026-10-12
+L01093|Vauxhal Corsa|2013|103,673 miles|2142|Diesel |manual|Grey|Hull Vehicle Sales|24 Sep 2026
+L01094|BMW X1|2021|39.3k|15293|Petrol|Manual|Red|Leeds Motors|2026-11-08
+L01095|VAUXHALL - ASTRA|2022|29479|GBP 9,598.16|Hybrid|Automatic|Grey|Hull Vehicle Sales|06/10/2026
+L01096|nissan Leaf|2024|16,810mi|GBP 14,588.10|Electric|Auto|Grey|Hull Vehicle Sales|25 Sep 2026
+L01097|FORD Puma|2023|25,930mi|12313|Petrol|Auto|Silver|York Autos|27/11/2026
+L01098|nissan Qashqai|2016|80,755mi|4580|Hybrid|Auto|grey|Hull Vehicle Sales|06/11/2026
+L01099|VAUXHALL Astra|2019|54,764mi|6239|Hybrid|Auto|White|Leeds Motors|29 Oct 2026
+L01100|Volkswagen Tiguan|2015|89,861 miles|GBP 5,251.67|Hybrid|manual|Silver|Sheffield Car Centre|27/09/2026
+L01101|ford Focus|2012|109440|GBP 2,137.57|Hybrid|manual|White|Hull Vehicle Sales|10 Sep 2026
+L01102|Nissan Qashqai|2015|84.3k|4254|Hybrid|Manual|White|Sheffield Car Centre|11/11/2026
+L01103|B.M.W - 3 SERIES|2023|24279|16852|petrol|Manual|Blue|York Autos|22/09/2026
+L01104|VW Tiguan|2013|103559|POA|Diesel|A|Red|Sheffield Car Centre|24/11/2026
+L01105|TOYOTA Corolla|unknown|47.4k|£7.9k|petrol|manual|White|Hull Vehicle Sales|20/09/2026
+L01106|B.M.W 3 Series|2023|23,763 miles|17598|Hybrid|Automatic|White|Sheffield Car Centre|2026-11-23
+L01107|volkswagen Tiguan|2022|54,878 km|£13,860|Diesel|manual|grey|Leeds Motors|28 Sep 2026
+L01108|Vauxhal Corsa|2023|20,424 miles|£11.5k|Diesel|Automatic|White|Leeds Motors|2026-09-09
+L01109|Toyta - C-HR|2020|48,156mi|£9,390|PETROL|M|grey|Hull Vehicle Sales|2026-09-12
+L01110|BMW - 3 SERIES|unknown|73431|£7.1k|Hybrid|M|Red|York Autos|2026-10-31
+L01111|Toyta C-HR|2020|48,073mi|£9.7k|Diesel |manual|White|Leeds Motors|07/10/2026
+L01112|Toyota - C-HR|2015|87,316 miles|£3.6k|Diesel |A|GREY|York Autos|03 Nov 2026
+L01113|ford Puma|2014|93.3k|£3.1k|Petrol|Automatic|Black|Sheffield Car Centre|19 Oct 2026
+L01114|Vauxhal Astra|2019|58,418 miles|£6.2k|Hybrid|A|Grey|Leeds Motors|2026-11-26
+L01115|FORD Puma|2017|71343|4298|Diesel |manual|Red|Leeds Motors|2026-11-10
+L01116|Nissan - LEAF|unknown|14,017mi|13450|Electric|Auto|Red|Hull Vehicle Sales|2026-11-08
+L01117|Volkswagen Golf|2020|68,461 km|GBP 9,330.66|PETROL|M|Grey|Leeds Motors|21 Nov 2026
+L01118|Ford Puma|2013|103724|£2,785|Hybrid|Automatic|Black|Hull Vehicle Sales|02/10/2026
+L01119|volkswagen Polo|2022||£12,120|Diesel|Manual|Red|Leeds Motors|2026-10-30
+L01120|nissan Qashqai|2018|109,511 km|7162|Petrol|A|Grey|Sheffield Car Centre|28/11/2026
+L01121|Ford Focus|2022|52,940 km|£10.2k|PETROL|Automatic|grey|York Autos|22/10/2026
+L01122|B.M.W X1|2020|44377|POA|Diesel |Auto|Black|Leeds Motors|2026-11-11
+L01123|V.W. - GOLF|2013|107,403 miles|GBP 3,681.84|Diesel |Automatic|Red|Leeds Motors|25 Sep 2026
+L01124|VW Tiguan|2020|51,223mi|GBP 8,256.62|Diesel |A|Black|York Autos|2026-11-23
+L01125|B.M.W X1|2020|72,525 km|GBP 12,385.46|PETROL|A|Blue|Sheffield Car Centre|2026-11-29
+L01126|Vauxhal Mokka|2023|30027|£10,468|Hybrid|manual|Blue|York Autos|08 Oct 2026
+L01127|TOYOTA Yaris|2014|94154|GBP 3,262.39|Hybrid|A|Grey|Hull Vehicle Sales|23/09/2026
+L01128|NISSAN Leaf|2019|51,578 miles|£6,383|Electric|Manual|Grey|Hull Vehicle Sales|17 Sep 2026
+L01129|B.M.W - 3 SERIES|2023|43,127 km|20684|PETROL|manual|GREY|York Autos|16/10/2026
+L01130|B.M.W 1 Series|2018||£9,769|Petrol|Auto|Blue|York Autos|2026-11-23
+L01131|nissan Juke|2021|43.6k|GBP 10,416.67|PETROL|manual|grey|Leeds Motors|07 Nov 2026
+L01132|V.W. Polo|2023|20,981 miles|£14,889|Petrol|A|White|York Autos|03/11/2026
+L01133|Vauxhall Mokka|2018|65.9k|5349|petrol|M|Silver|Leeds Motors|2026-09-13
+L01134|Nissan Qashqai|2022|34483|GBP 12,446.85|Hybrid|Automatic|White|Leeds Motors|15/09/2026
+L01135|Vauxhall Mokka|2024|15316|12433|PETROL|A|Black|Leeds Motors|14/10/2026
+L01136|Vauxhall Corsa|2012|112.6k|£2,075|Hybrid|Automatic|Black|York Autos|03/10/2026
+L01137|FORD Focus|2021|39,886 miles|£9.7k|petrol|Automatic|grey|Sheffield Car Centre|02 Sep 2026
+L01138|Toyta Yaris|2015|90,722mi|£3.8k|Petrol|Manual|Blue|Leeds Motors|19/11/2026
+L01139|B.M.W X1|2014|95779|POA|Petrol|A|Red|Leeds Motors|21 Nov 2026
+L01140|BMW - 1 SERIES|2018|62547|9500|Hybrid|Manual|Grey|Leeds Motors|24 Oct 2026
+L01141|VW Tiguan|2020|47,721 miles|9690|PETROL|manual|Silver|York Autos|2026-09-29
+L01142|Ford  - FIESTA|2012|110,344mi|£2,529|Hybrid|Automatic|White|Sheffield Car Centre|2026-09-26
+L01143|Ford  Fiesta|2015|86,988mi|GBP 3,847.01|Petrol|Automatic|Red|Leeds Motors|10 Nov 2026
+L01144|Ford  Fiesta|2024|23,065 km|£15.5k|petrol|A|Blue|York Autos|17 Nov 2026
+L01145|B.M.W 3 Series|2016|78,204mi|£6,482|Petrol|Manual|Red|Sheffield Car Centre|2026-09-20
+L01146|ford Puma|2018|61805|GBP 5,390.84|Hybrid|M|Red|York Autos|01 Oct 2026
+L01147|Toyta Corolla|2018|61610|£7,164|petrol|A|Silver|Sheffield Car Centre|12/09/2026
+L01148|ford Focus|2016|82,080 miles|GBP 4,055.03|Hybrid|M|Grey|Hull Vehicle Sales|20 Oct 2026
+L01149|Vauxhall - ASTRA|2015|89.4k|GBP 3,614.71|Hybrid|M|Grey|Leeds Motors|09/10/2026
+L01150|Nissan Leaf|2012|111452|GBP 2,566.56|Electric|Manual|Red|Leeds Motors|29/09/2026
+L01151|TOYOTA Yaris|2024|11427|£15,519|PETROL|Manual|Blue|York Autos|2026-11-28
+L01152|TOYOTA Corolla|2017|74,491 miles|GBP 4,872.61|Diesel|Manual|Black|Sheffield Car Centre|2026-10-08
+L01152|TOYOTA Corolla|2017|74,491 miles|GBP 4,872.61|Diesel|Manual|Black|Sheffield Car Centre|2026-10-08
+L01153|Nissan Juke|2018|61,694 miles|6775|Petrol|A|GREY|York Autos|05/10/2026
+L01154|Vauxhall Astra|2020|44210|GBP 7,641.11|petrol|manual|grey|Hull Vehicle Sales|07 Nov 2026
+L01155|Ford  Puma|2023|25,698mi|£10,756|PETROL|manual|Silver|Hull Vehicle Sales|09 Sep 2026
+L01156|VAUXHALL Astra|2017|69.1k|GBP 4,473.29|Diesel|Auto|Grey|York Autos|30/10/2026
+L01157|TOYOTA Yaris|2018|66,033 miles|7093|petrol|Automatic|Black|Sheffield Car Centre|12 Sep 2026
+L01158|volkswagen Tiguan|2014|93.2k|£3.7k|petrol|Manual|Grey|Leeds Motors|2026-10-18
+L01158|volkswagen Tiguan|2014|93.2k|£3.7k|petrol|Manual|Grey|Leeds Motors|2026-10-18
+L01159|Volkswagen Golf|unknown|95872|£4.0k|Petrol|A|Black|Sheffield Car Centre|22 Oct 2026
+L01160|Vauxhall Mokka|2021|38435|7386|Hybrid|Auto|Blue|Sheffield Car Centre|12 Sep 2026
+L01161|Volkswagen Tiguan|2024|17372|16755|PETROL|manual|Silver|York Autos|2026-10-04
+L01162|Bmw - 3 SERIES|2018|102,467 km|£9.5k|PETROL|Manual|Black|York Autos|19/09/2026
+L01163|Toyta - C-HR|2016|132,819 km|£4.8k|Petrol|Auto|Red|Hull Vehicle Sales|24 Oct 2026
+L01164|BMW 1 Series|2021|37.5k|£12,028|Diesel |M|Blue|Hull Vehicle Sales|12 Sep 2026
+L01165|Ford  Fiesta|2018|68,013mi|GBP 5,910.95|Hybrid|Manual|Blue|Hull Vehicle Sales|2026-09-25
+L01166|FORD Kuga|2013|105330|£3,053|Diesel|M|Blue|Sheffield Car Centre|2026-09-20
+L01167|NISSAN Leaf|2015|149,450 km|GBP 4,444.47|Electric|Auto|Silver|York Autos|18 Nov 2026
+L01168|Toyota C-HR|2018|64,054 miles|GBP 6,672.88|Diesel |Manual|Blue|Leeds Motors|12/10/2026
+L01169|Nissan Leaf|2024|15,052 miles|£15.7k|Electric|manual|Blue|York Autos|21 Oct 2026
+L01169|Nissan Leaf|2024|15,052 miles|£15.7k|Electric|manual|Blue|York Autos|21 Oct 2026
+L01170|BMW - 3 SERIES|2023|45,488 km|17949|Diesel|Automatic|White|York Autos|2026-10-07
+L01171|VW Tiguan|2020|71,750 km|£10,867|Diesel|M|Blue|Hull Vehicle Sales|06 Sep 2026
+L01172|volkswagen Tiguan|2021|42465|GBP 12,759.62|Hybrid|A|Grey|Hull Vehicle Sales|2026-11-26
+L01173|TOYOTA - COROLLA|2015|87,227mi|£3.6k|petrol|Auto|White|Sheffield Car Centre|27/11/2026
+L01174|Ford Focus|2015|88140|£3.6k|Hybrid|Manual|Silver|Leeds Motors|2026-11-01
+L01175|Vauxhal Corsa|2022|34,193 miles|9194|petrol|Auto|Blue|Leeds Motors|2026-09-15
+L01176|B.M.W 3 Series|2020|44,793mi|£13.3k|PETROL|Automatic|GREY|Hull Vehicle Sales|16 Sep 2026
+L01177|BMW - X1|2020|47,953 miles|10481|Hybrid|M|Blue|Sheffield Car Centre|16 Oct 2026
+L01178|Bmw - 3 SERIES|2017|71245|£8.2k|PETROL|manual|White|Sheffield Car Centre|26 Nov 2026
+L01178|Bmw - 3 SERIES|2017|71245|£8.2k|PETROL|manual|White|Sheffield Car Centre|26 Nov 2026
+L01179|Ford  Fiesta|2015|86085|£3.3k|petrol|M|GREY|Leeds Motors|2026-09-25
+L01180|VAUXHALL - ASTRA|2017|68.4k|£4,923|petrol|A|grey|York Autos|2026-09-10
+L01181|Volkswagen Golf|2023|20.6k|14694|Hybrid|Auto|Black|Leeds Motors|2026-09-21
+L01182|Nissan Leaf|2015|84,918 miles|4486|Electric|Automatic|Grey|Hull Vehicle Sales|17 Sep 2026
+L01183|NISSAN Juke|2017|69,922 miles|£4.9k|PETROL|manual|Black|Sheffield Car Centre|31 Oct 2026
+L01184|Vauxhall - CORSA|2019|54642|£5.7k|PETROL|A|Grey|Leeds Motors|05/10/2026
+L01185|Nissan Juke|2015|91,030 miles|3834|Petrol|manual|Black|York Autos|2026-10-23
+L01186|VAUXHALL - ASTRA|2020|51.5k|£6,637|Diesel |Auto|White|York Autos|01/11/2026
+L01187|Nissan Qashqai|2016|77524|4520|PETROL|Automatic|White|Sheffield Car Centre|2026-11-17
+L01188|Volkswagen Golf|2021|37,217 miles|GBP 10,300.99|PETROL|Manual|GREY|York Autos|2026-11-18
+L01189|Volkswagen Golf|2020|72,952 km|£8,817|Diesel|manual|White|Sheffield Car Centre|28/11/2026
+L01190|Nissan Juke|2019|88,665 km|POA|Diesel |Auto|Silver|York Autos|04/10/2026
+L01191|VW Tiguan|2021|34,543mi|10747|petrol|Automatic|White|Leeds Motors|12/10/2026
+L01192|Ford Fiesta|2018|60,399mi|£5.3k|Petrol|Automatic|GREY|Sheffield Car Centre|15/10/2026
+L01193|Toyota - COROLLA|2022|27290|GBP 13,308.55|Diesel |Manual|White|York Autos|12 Oct 2026
+L01194|Nissan Qashqai|2019|56,648mi|7665|PETROL|Automatic|Blue|Leeds Motors|23/09/2026
+L01195|Vauxhal - CORSA|2021|65,236 km|8243|Diesel |manual|Black|Sheffield Car Centre|15 Sep 2026
+L01196|nissan Leaf|2015|87,035 miles|£3.8k|Electric|Auto|White|York Autos|02 Oct 2026
+L01197|Toyota - C-HR|2024|17.2k|£17,017|Petrol|manual|GREY|York Autos|01 Sep 2026
+L01198|Toyota - COROLLA|2021|34627|£9.1k|PETROL|Auto|Grey|York Autos|13/10/2026
+L01199|FORD Kuga|2020|50915|£8,413|PETROL|A|Blue|Hull Vehicle Sales|16 Oct 2026
+L01200|Bmw X1|2018|70597|£10,182|Hybrid|Manual|Black|Leeds Motors|04/10/2026

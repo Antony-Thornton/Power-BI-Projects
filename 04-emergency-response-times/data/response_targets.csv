@@ -1,0 +1,5 @@
+Grade,AreaType,TargetMinutes
+Grade 1 - Emergency,Urban,15
+Grade 1 - Emergency,Rural,20
+Grade 2 - Priority,Urban,60
+Grade 2 - Priority,Rural,60

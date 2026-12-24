@@ -1,0 +1,45 @@
+{
+  "name": "Yorkshire Motor Group v2",
+  "dataColors": ["#1F2A44", "#00A6A6", "#F2A541", "#5B6C8F", "#E4572E", "#8CB369", "#9A8C98", "#3D7EA6"],
+  "background": "#FFFFFF",
+  "foreground": "#2B4C7E",
+  "foregroundNeutralSecondary": "#4A6491",
+  "foregroundNeutralTertiary": "#7A8FB3",
+  "tableAccent": "#00A6A6",
+  "good": "#2E9E6B",
+  "neutral": "#F2A541",
+  "bad": "#D64545",
+  "maximum": "#00A6A6",
+  "center": "#F4F6F8",
+  "minimum": "#D64545",
+  "textClasses": {
+    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#2B4C7E" },
+    "header":  { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#2B4C7E" },
+    "label":   { "fontFace": "Segoe UI", "fontSize": 10, "color": "#4A6491" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#00A6A6" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title":        [{ "fontColor": { "solid": { "color": "#2B4C7E" } } }],
+        "subTitle":     [{ "fontColor": { "solid": { "color": "#4A6491" } } }],
+        "categoryAxis": [{ "labelColor": { "solid": { "color": "#4A6491" } }, "titleColor": { "solid": { "color": "#2B4C7E" } } }],
+        "valueAxis":    [{ "labelColor": { "solid": { "color": "#4A6491" } }, "titleColor": { "solid": { "color": "#2B4C7E" } } }],
+        "legend":       [{ "labelColor": { "solid": { "color": "#4A6491" } } }],
+        "labels":       [{ "color": { "solid": { "color": "#2B4C7E" } } }]
+      }
+    },
+    "slicer": {
+      "*": {
+        "header": [{ "fontColor": { "solid": { "color": "#2B4C7E" } } }],
+        "items":  [{ "fontColor": { "solid": { "color": "#4A6491" } } }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels":         [{ "color": { "solid": { "color": "#00A6A6" } } }],
+        "categoryLabels": [{ "color": { "solid": { "color": "#4A6491" } } }]
+      }
+    }
+  }
+}

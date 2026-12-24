@@ -1,0 +1,13 @@
+ModelID,Make,Model,BodyType,FuelType,NewListPrice
+M01,Ford,Puma,SUV,Petrol,24500
+M02,Ford,Kuga,SUV,Hybrid,33000
+M03,Vauxhall,Corsa,Hatchback,Petrol,19500
+M04,Vauxhall,Corsa Electric,Hatchback,Electric,29000
+M05,Kia,Sportage,SUV,Hybrid,32500
+M06,Kia,EV6,SUV,Electric,45000
+M07,Toyota,Yaris,Hatchback,Hybrid,22000
+M08,Toyota,RAV4,SUV,Hybrid,36500
+M09,Nissan,Qashqai,SUV,Petrol,28000
+M10,Nissan,Leaf,Hatchback,Electric,29500
+M11,BMW,3 Series,Saloon,Diesel,39000
+M12,BMW,i4,Saloon,Electric,52000
