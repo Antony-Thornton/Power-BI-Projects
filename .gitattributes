@@ -1,0 +1,9 @@
+# Normalise line endings (stops the LF/CRLF warnings)
+* text=auto
+
+# Binary files – never modify
+*.pbix binary
+*.pbit binary
+*.png  binary
+*.jpg  binary
+*.webp binary
